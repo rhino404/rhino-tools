@@ -1,6 +1,6 @@
 # Ryno Tools — Full Content Guide
 
-Last updated: 2026-07-02
+Last updated: 2026-07-22
 
 Ryno Tools is a free, offline-capable Progressive Web App for certification exam preparation. No login required, no paywalls, no tracking.
 
@@ -138,6 +138,11 @@ Each question includes:
 ## Articles
 
 <!-- blog-articles:start -->
+- [Blue-Green vs. Canary Deployment: Which Strategy Should You Use?](https://ryno.tools/blog/blue-green-vs-canary-deployment/) — Blue-green flips traffic instantly between two environments. Canary shifts it gradually to a small slice of users. Here's how the two strategies actually compare — and when to use each.
+  author: Ask Ryno
+  published: 2026-07-22
+  track: devops/cicd
+  tags: deployment, canary, blue-green, rollback, reliability
 - [Docker vs Kubernetes: What's the Difference?](https://ryno.tools/blog/docker-vs-kubernetes/) — Most people assume Docker and Kubernetes are rivals and you pick one or the other. The reality is more useful: they operate at entirely different layers, and the most common production stack uses both.
   author: Ask Ryno
   published: 2026-07-01

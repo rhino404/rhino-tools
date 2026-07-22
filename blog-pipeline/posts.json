@@ -1,5 +1,29 @@
 [
   {
+    "slug": "blue-green-vs-canary-deployment",
+    "title": "Blue-Green vs. Canary Deployment: Which Strategy Should You Use?",
+    "description": "Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius.",
+    "excerpt": "Blue-green flips traffic instantly between two environments. Canary shifts it gradually to a small slice of users. Here's how the two strategies actually compare — and when to use each.",
+    "track": "devops/cicd",
+    "trackLabel": "DevOps — CI/CD",
+    "trackIcon": "⚙️",
+    "trackSlug": "devops",
+    "trackCategory": "devops",
+    "trackImage": "/images/blog/devops-blog-hero.webp",
+    "trackImageAlt": "Software engineering and DevOps workflow diagram — Ryno Tools DevOps interview prep",
+    "tags": [
+      "deployment",
+      "canary",
+      "blue-green",
+      "rollback",
+      "reliability"
+    ],
+    "datePublished": "2026-07-22",
+    "dateModified": "2026-07-22",
+    "readingTime": 7,
+    "url": "/blog/blue-green-vs-canary-deployment/"
+  },
+  {
     "slug": "docker-vs-kubernetes",
     "title": "Docker vs Kubernetes: What's the Difference?",
     "description": "Docker and Kubernetes are not competitors — they solve different problems. Learn what each tool actually does, how they work together, and when to use both.",

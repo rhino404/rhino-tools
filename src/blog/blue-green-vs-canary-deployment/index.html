@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5" />
+
+  <!-- SEO -->
+  <title>Blue-Green vs. Canary Deployment: Which Strategy Should You Use? | Ryno Tools Blog</title>
+  <meta name="description" content="Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius." />
+  <meta name="author" content="Ask Ryno" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://ryno.tools/blog/blue-green-vs-canary-deployment/" />
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="Ryno Tools" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Blue-Green vs. Canary Deployment: Which Strategy Should You Use? | Ryno Tools Blog" />
+  <meta property="og:description" content="Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius." />
+  <meta property="og:url" content="https://ryno.tools/blog/blue-green-vs-canary-deployment/" />
+  <meta property="og:image" content="https://ryno.tools/images/blog/devops-blog-hero.webp" />
+  <meta property="og:image:alt" content="Software engineering and DevOps workflow diagram — Ryno Tools DevOps interview prep" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="article:published_time" content="2026-07-22" />
+  <meta property="article:modified_time" content="2026-07-22" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Blue-Green vs. Canary Deployment: Which Strategy Should You Use? | Ryno Tools Blog" />
+  <meta name="twitter:description" content="Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius." />
+  <meta name="twitter:image" content="https://ryno.tools/images/blog/devops-blog-hero.webp" />
+
+  <!-- RSS Feed Discovery -->
+  <link rel="alternate" type="application/rss+xml" title="Ryno Tools Blog" href="https://ryno.tools/blog/feed.xml" />
+
+  <!-- Ads / Analytics -->
+  <meta name="google-adsense-account" content="ca-pub-5854133806080130" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WCJFB67G3V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-WCJFB67G3V");
+  </script>
+
+  <!-- Favicons / PWA -->
+  <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/images/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0f1115" />
+
+  <!-- Fonts + Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<!-- chrome-assets:start -->
+  <link rel="stylesheet" href="/css/theme.css?v=7978a3ce" />
+  <link rel="stylesheet" href="/css/chrome.css?v=e8580f28" />
+<!-- chrome-assets:end -->
+  <link rel="stylesheet" href="/css/blog.css?v=20260615a" />
+
+  <!-- Structured Data: BlogPosting + BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://ryno.tools/blog/blue-green-vs-canary-deployment/",
+        "headline": "Blue-Green vs. Canary Deployment: Which Strategy Should You Use?",
+        "description": "Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius.",
+        "url": "https://ryno.tools/blog/blue-green-vs-canary-deployment/",
+        "datePublished": "2026-07-22",
+        "dateModified": "2026-07-22",
+        "author": {
+          "@type": "Person",
+          "@id": "https://ryno.tools/#ask-ryno",
+          "name": "Ask Ryno",
+          "url": "https://ryno.tools/pages/about.html"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://ryno.tools/#org",
+          "name": "Ryno Tools",
+          "url": "https://ryno.tools/",
+          "logo": "https://ryno.tools/images/logo.webp"
+        },
+        "mainEntityOfPage": "https://ryno.tools/blog/blue-green-vs-canary-deployment/",
+        "image": "https://ryno.tools/images/blog/devops-blog-hero.webp",
+        "inLanguage": "en",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".blog-article-header h1", ".blog-body > p:first-child"]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ryno.tools/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ryno.tools/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Blue-Green vs. Canary Deployment: Which Strategy Should You Use?", "item": "https://ryno.tools/blog/blue-green-vs-canary-deployment/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  
+</head>
+
+<body class="dark-mode blog-post-page">
+
+  <!-- Theme bootstrap (no app JS needed) -->
+  <script>
+    (function() {
+      const t = localStorage.getItem('theme');
+      const d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = t || (d ? 'dark' : 'light');
+      document.body.classList.remove('dark-mode', 'light-mode');
+      document.body.classList.add(theme === 'dark' ? 'dark-mode' : 'light-mode');
+      document.addEventListener('DOMContentLoaded', function() {
+        var btn = document.querySelector('.blog-theme-toggle');
+        if (btn) btn.textContent = theme === 'dark' ? '🌕' : '🌑';
+      });
+    })();
+  </script>
+
+<!-- chrome-header:start active="blog" -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="site-brand" aria-label="Ryno Tools Home">
+        <img src="/images/logos/ryno_logo_black_full.webp" alt="Ryno Tools" class="site-brand-wordmark site-brand-wordmark--light" width="876" height="226" />
+        <img src="/images/logos/ryno_logo_white_full.webp" alt="Ryno Tools" class="site-brand-wordmark site-brand-wordmark--dark" width="880" height="226" />
+      </a>
+      <button class="site-nav-toggle" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg class="hamburger-icon hamburger-open" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6"  x2="19" y2="6"/><line x1="3" y1="11" x2="19" y2="11"/><line x1="3" y1="16" x2="19" y2="16"/></svg>
+        <svg class="hamburger-icon hamburger-close" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="4" x2="18" y2="18"/><line x1="18" y1="4" x2="4" y2="18"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+            Topics
+            <svg class="nav-dropdown-caret" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2,3 5,7 8,3"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="/ham-radio/">Ham Radio</a>
+            <a href="/falconry/">Falconry</a>
+            <a href="/security-plus/">Security+</a>
+            <a href="/devops/">DevOps</a>
+            <a href="/japanese/">Japanese</a>
+          </div>
+        </div>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/pages/about.html">About</a>
+      </nav>
+      <button id="dark-mode-toggle" class="site-theme-toggle icon-btn" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+<!-- chrome-header:end -->
+
+  <main class="blog-post-main">
+
+    <!-- Breadcrumb -->
+    <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li aria-current="page">Blue-Green vs. Canary Deployment: Which Strategy Should You Use?</li>
+      </ol>
+    </nav>
+
+    <!-- Hero banner: track wallpaper behind gradient overlay -->
+    <div class="blog-hero blog-hero--devops">
+      <img src="/images/blog/devops-blog-hero.webp" alt="Software engineering and DevOps workflow diagram — Ryno Tools DevOps interview prep" class="blog-hero-img" width="1200" height="630" fetchpriority="high" decoding="async" />
+      <span class="blog-hero-track-badge">DevOps — CI/CD</span>
+      <span class="blog-hero-icon">⚙️</span>
+    </div>
+
+    <article class="blog-article">
+      <header class="blog-article-header">
+        <h1>Blue-Green vs. Canary Deployment: Which Strategy Should You Use?</h1>
+        <div class="blog-byline">
+          <span class="blog-author">By <strong>Ask Ryno</strong></span>
+          <span class="blog-sep">·</span>
+          <time datetime="2026-07-22">July 22, 2026</time>
+          <span class="blog-sep">·</span>
+          <span class="blog-reading-time">7 min read</span>
+        </div>
+        <p class="blog-disclosure"><em>This article was drafted with AI assistance and reviewed by a human before publishing. Sources are listed below so you can verify everything yourself.</em></p>
+      </header>
+
+      
+
+      <div class="blog-body">
+        <p><strong>Blue-green</strong> and <strong>canary</strong> are both deployment strategies for releasing a new software version with minimal downtime and a fast path back to safety — but they get there in fundamentally different ways. Blue-green cuts traffic over instantly between two complete environments; canary shifts traffic gradually to a small slice of production. Knowing which one fits a given system is a core skill for anyone shipping software on a real pipeline, and it's a favorite interview and certification topic because the tradeoffs are concrete and testable.</p>
+<blockquote>
+<p><strong>TL;DR:</strong> Blue-green deployment runs two full, identical environments and switches all traffic at once via a router or load balancer — rollback means switching back. Canary deployment sends a small percentage of traffic to the new version, watches metrics, and expands gradually — rollback means halting the rollout. Blue-green favors instant, clean cutovers; canary favors smaller blast radius and real-traffic validation.</p>
+</blockquote>
+<h2>What is a rolling deployment?</h2>
+<p>Before comparing blue-green and canary, it helps to anchor on the simplest baseline: the <strong>rolling deployment</strong>. A rolling deployment replaces old instances with new ones a few at a time — deploy the new version to one server (or one Kubernetes pod), let it pass health checks, then move to the next batch, repeating until every instance runs the new version. AWS's introductory DevOps documentation describes this as an in-place update pattern that avoids provisioning duplicate infrastructure.</p>
+<p>Rolling deployments are the default in most container orchestrators because they need no extra environment and no traffic-splitting layer beyond a standard load balancer. The tradeoff: old and new versions run side by side for the whole rollout, and rollback means running the update in reverse — slower than blue-green or canary, and it can leave a system partially rolled back if something breaks midway.</p>
+<h2>What is blue-green deployment?</h2>
+<p><strong>Blue-green deployment</strong> maintains two complete, independent production environments — conventionally called blue and green. At any given moment, one serves all live traffic while the other sits idle or hosts the version being staged and tested. As Martin Fowler describes it, the fundamental idea is to keep the environments as close to identical as possible so that switching between them is safe and predictable.</p>
+<p>The mechanics are straightforward: deploy the new release to the idle environment, run smoke tests against it, and once it's confirmed healthy, redirect the router or load balancer so all traffic points to it. That cutover is a single atomic switch — one moment users hit blue, the next they hit green. If something goes wrong after the switch, rollback is just as fast: point the router back at blue. AWS's blue/green whitepaper frames this as a major advantage over traditional in-place redeploys, where rolling back means redeploying an older build from scratch and waiting for it to come back online.</p>
+<p>The cost of that speed is infrastructure. Running two full production-sized environments — even briefly, during the cutover window — roughly doubles compute spend for that period. Blue-green also complicates stateful systems: a database schema change has to work with both old and new application code until the cutover completes, which is why Fowler recommends decoupling schema changes from the app deploy and shipping backward-compatible migrations first.</p>
+<h2>What is canary deployment?</h2>
+<p><strong>Canary deployment</strong> takes a different approach: instead of an all-at-once switch, it shifts a small percentage of production traffic — often 1-10% — to the new version first, while the rest of production keeps running the old one. Fowler's writeup on canary release describes it as reducing risk by exposing a new version to a small subset of real users before committing to a full rollout. If the canary cohort shows healthy error rates, latency, and business metrics, the rollout expands in increments — say 10%, then 25%, then 100% — until the new version fully replaces the old one.</p>
+<p>Google Cloud's deployment strategy documentation describes canary as a progressive deployment where the app runs on only a portion of infrastructure at first and gets tested there before further rollout. The key operational difference from blue-green is that canary validates against live production traffic at small scale, rather than validating an entirely separate environment before cutover. That makes it especially good at catching problems that only show up under real traffic — load-dependent bugs, edge-case inputs, or interactions with other live services.</p>
+<p>Rollback in a canary deployment means stopping the rollout and routing the canary slice's traffic back to the stable version, rather than flipping one big switch. Because only a fraction of users were ever exposed, the blast radius of a bad release stays small. Many canary setups automate this: monitoring watches error rate and latency thresholds and triggers an automatic rollback if the canary cohort regresses, without waiting for a human to notice.</p>
+<blockquote>
+<p><strong>Exam tip:</strong> A common trap is assuming canary and blue-green are mutually exclusive. In practice they're complementary — a team can run a canary phase (small traffic slice, live validation) inside the "green" environment before committing to a full blue-green cutover. AWS's canary deployment guidance even calls the practice of testing a green environment with a small slice of real traffic "canary analysis."</p>
+</blockquote>
+<h2>How do blue-green and canary compare?</h2>
+<p>The two strategies optimize for different things:</p>
+<ul>
+<li><strong>Rollback speed</strong>: Blue-green rollback is a single router switch — often the fastest recovery of any strategy. Canary rollback means halting an in-progress rollout, which is nearly as fast but affects a smaller population to begin with.</li>
+<li><strong>Blast radius</strong>: Canary wins here — a bad release only reaches the canary cohort before detection. Blue-green's cutover is all-or-nothing, so if a subtle bug slips past pre-cutover testing, it hits 100% of users at once.</li>
+<li><strong>Infrastructure cost</strong>: Blue-green requires two full environments, at least temporarily — real cost overhead. Canary typically reuses the existing fleet and just adjusts traffic weighting, so the marginal infrastructure cost is lower.</li>
+<li><strong>Complexity</strong>: Canary requires real-time metric monitoring and automated (or disciplined manual) rollback triggers tied to traffic percentages. Blue-green requires environment parity and a reliable traffic-switching layer, but the release logic itself is simpler — no incremental math, just on or off.</li>
+<li><strong>Best fit</strong>: Blue-green suits releases where you need a guaranteed instant, clean cutover — major version bumps, backward-incompatible changes, or systems where any period of mixed old/new behavior is unacceptable. Canary suits high-traffic, user-facing services where validating against real traffic patterns matters more than a pristine cutover, and where the team has strong metrics and automated rollback in place.</li>
+</ul>
+<p>Neither replaces good testing earlier in the pipeline — both are safety nets for the moment code reaches production, not a substitute for the build, test, and scan stages before it. Their real value shows up in DORA's change failure rate metric: strategies that shrink blast radius and speed up rollback directly reduce the share of deployments needing an emergency fix, one of the core signals DORA uses to separate high- and low-performing delivery teams.</p>
+<h2>Frequently asked</h2>
+<p><strong>Is canary deployment a type of blue-green deployment?</strong></p>
+<p>No, though they're related. Blue-green performs one instant full cutover between two static environments; canary performs a gradual, incremental traffic shift, often within the same fleet rather than a separate parallel environment.</p>
+<p><strong>Which strategy has faster rollback: blue-green or canary?</strong></p>
+<p>Blue-green is typically fastest in absolute terms — a single router switch reverts 100% of traffic instantly. Canary rollback is nearly as fast operationally, but since only a small slice was ever on the new version, the practical impact of a canary failure is usually smaller to begin with.</p>
+<p><strong>Do I need Kubernetes to run canary or blue-green deployments?</strong></p>
+<p>No. Both patterns live at the traffic-routing layer — a Kubernetes service mesh, a cloud load balancer, a CDN, or a feature-flag system can all implement them.</p>
+      </div>
+
+      <!-- Quiz CTA -->
+      <div class="blog-quiz-cta">
+        <p>Ready to test your knowledge?</p>
+        <a href="/devops/" class="blog-cta-btn">
+          Practice DevOps — CI/CD on Ryno Tools →
+        </a>
+      </div>
+
+      <!-- Sources -->
+      <section class="blog-sources" aria-label="Sources">
+        <h2>Sources</h2>
+        <ul>
+          <li><a href="https://martinfowler.com/bliki/BlueGreenDeployment.html" target="_blank" rel="noopener noreferrer">BlueGreenDeployment</a> — Martin Fowler (accessed 2026-07-22)</li>
+          <li><a href="https://martinfowler.com/bliki/CanaryRelease.html" target="_blank" rel="noopener noreferrer">CanaryRelease</a> — Martin Fowler (accessed 2026-07-22)</li>
+          <li><a href="https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/deployment-strategies.html" target="_blank" rel="noopener noreferrer">Introduction to DevOps on AWS — Deployment Strategies</a> — AWS (accessed 2026-07-22)</li>
+          <li><a href="https://docs.aws.amazon.com/whitepapers/latest/blue-green-deployments/introduction.html" target="_blank" rel="noopener noreferrer">Blue/Green Deployments on AWS</a> — AWS (accessed 2026-07-22)</li>
+          <li><a href="https://cloud.google.com/deploy/docs/deployment-strategies" target="_blank" rel="noopener noreferrer">Cloud Deploy — Deployment Strategies</a> — Google Cloud (accessed 2026-07-22)</li>
+          <li><a href="https://dora.dev/guides/dora-metrics-four-keys/" target="_blank" rel="noopener noreferrer">DORA — Four Keys Metrics Guide</a> — DORA (accessed 2026-07-22)</li>
+        </ul>
+      </section>
+
+      <!-- Related Posts -->
+      <section class="blog-related" aria-label="Related articles">
+        <h2>Related Study Guides</h2>
+        <ul>
+        <li><a href="/blog/docker-vs-kubernetes/">Docker vs Kubernetes: What's the Difference?</a></li>
+        <li><a href="/blog/what-is-infrastructure-as-code/">What Is Infrastructure as Code? A Plain-English Guide for Developers</a></li>
+        </ul>
+        <p><a href="/devops/">Browse all DevOps — CI/CD practice tools on Ryno Tools →</a></p>
+      </section>
+
+      <!-- Share -->
+      <div class="blog-share">
+        <p>Found this helpful? Share it:</p>
+        <div class="blog-share-btns">
+          <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fryno.tools%2Fblog%2Fblue-green-vs-canary-deployment%2F&text=Blue-Green%20vs.%20Canary%20Deployment%3A%20Which%20Strategy%20Should%20You%20Use%3F" target="_blank" rel="noopener noreferrer" class="blog-share-btn" aria-label="Share on X">X / Twitter</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fryno.tools%2Fblog%2Fblue-green-vs-canary-deployment%2F" target="_blank" rel="noopener noreferrer" class="blog-share-btn" aria-label="Share on LinkedIn">LinkedIn</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fryno.tools%2Fblog%2Fblue-green-vs-canary-deployment%2F" target="_blank" rel="noopener noreferrer" class="blog-share-btn" aria-label="Share on Facebook">Facebook</a>
+          <button class="blog-share-btn blog-copy-link" onclick="navigator.clipboard&&navigator.clipboard.writeText(window.location.href).then(function(){var b=this;b.textContent='Copied!';setTimeout(function(){b.textContent='Copy Link'},2000)}.bind(this))" aria-label="Copy link">Copy Link</button>
+        </div>
+      </div>
+
+    </article>
+  </main>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('/service-worker.js')
+          .then(function(reg) { reg.update(); })
+          .catch(function(err) { console.warn('[SW]', err); });
+      });
+    }
+  </script>
+
+<!-- chrome-footer:start -->
+  <footer class="site-footer">
+    <a href="/" class="site-footer-logo" aria-label="Ryno Tools — Home">
+      <img src="/images/logos/ryno_logo_white.webp" alt="Ryno Tools" class="site-footer-logo-img site-footer-logo-img--dark" width="423" height="328" />
+      <img src="/images/logos/ryno_logo_black.webp" alt="Ryno Tools" class="site-footer-logo-img site-footer-logo-img--light" width="427" height="335" />
+    </a>
+    <div class="site-footer-newsletter">
+      <p class="site-footer-newsletter-label">Stay in touch</p>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-status" id="newsletter-status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <div class="site-footer-social">
+      <a href="https://github.com/rhino404" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+          <path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12.02c0 5.1 3.29 9.43 7.86 10.96.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.77 2.72 1.26 3.38.97.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.3 1.19-3.11-.12-.3-.52-1.52.11-3.17 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.65.23 2.87.11 3.17.74.81 1.19 1.85 1.19 3.11 0 4.43-2.68 5.4-5.24 5.69.41.35.78 1.04.78 2.1v3.11c0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/>
+        </svg>
+      </a>
+    </div>
+    <ul class="site-footer-nav">
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/pages/about.html">About</a></li>
+      <li><a href="/pages/privacy.html">Privacy</a></li>
+      <li><a href="/pages/terms.html">Terms</a></li>
+    </ul>
+    <p class="site-footer-copy">Copyright &copy; <script>document.write(new Date().getFullYear())</script> Ryno Tools. All rights reserved.</p>
+  </footer>
+  <script src="/js/chrome.js?v=93713c89"></script>
+<!-- chrome-footer:end -->
+
+</body>
+</html>

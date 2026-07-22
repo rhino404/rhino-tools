@@ -1,5 +1,21 @@
 [
   {
+    "slug": "blue-green-vs-canary-deployment",
+    "title": "Blue-Green vs Canary Deployments Explained",
+    "track": "devops/cicd",
+    "intentKeyword": "blue green vs canary deployment",
+    "status": "published",
+    "priority": "medium",
+    "targetMonth": "2026-08",
+    "sourcesHint": "Deployment strategy tradeoffs; rollback; traffic shifting.",
+    "differentiator": "Deployment strategy comparison — release mechanics, not pipeline setup or IaC.",
+    "relatedPosts": [
+      "what-is-cicd-beginners-guide"
+    ],
+    "publishedDate": "2026-07-22",
+    "refreshBy": "2027-07-22"
+  },
+  {
     "slug": "docker-vs-kubernetes",
     "title": "Docker vs Kubernetes: What's the Difference?",
     "track": "devops/containers-k8s",
@@ -380,20 +396,6 @@
     "differentiator": "Level comparison and upgrade path — not an introduction to N5 or a learning guide.",
     "relatedPosts": [
       "what-is-jlpt-n5"
-    ]
-  },
-  {
-    "slug": "blue-green-vs-canary-deployment",
-    "title": "Blue-Green vs Canary Deployments Explained",
-    "track": "devops/cicd",
-    "intentKeyword": "blue green vs canary deployment",
-    "status": "idea",
-    "priority": "medium",
-    "targetMonth": "2026-08",
-    "sourcesHint": "Deployment strategy tradeoffs; rollback; traffic shifting.",
-    "differentiator": "Deployment strategy comparison — release mechanics, not pipeline setup or IaC.",
-    "relatedPosts": [
-      "what-is-cicd-beginners-guide"
     ]
   },
   {
