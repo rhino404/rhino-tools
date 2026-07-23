@@ -1,5 +1,6 @@
 ---
 title: "What Is an SLI, SLO, and SLA? A Plain-English Guide for DevOps Beginners"
+seoTitle: "What Is an SLI, SLO, and SLA in DevOps?"
 slug: what-is-sli-slo-sla-devops
 description: "SLI, SLO, SLA, and error budgets explained in plain English for DevOps beginners — with concrete examples and interview Q&A on reliability concepts."
 track: devops/core-concepts

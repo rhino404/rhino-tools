@@ -1,5 +1,6 @@
 ---
 title: "Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now"
+seoTitle: "Security+ SY0-701 vs SY0-801: What Changes"
 slug: sy0-701-vs-sy0-801-security-plus
 description: "SY0-801 is coming but not here yet. Learn what changes between Security+ versions, when 801 drops, and why taking SY0-701 now is the right call."
 track: cybersecurity/sy0-701

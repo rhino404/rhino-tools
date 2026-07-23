@@ -128,6 +128,12 @@ for (const file of draftFiles) {
     if (meta.description.length > 160) warn(file, `description too long (${meta.description.length} chars, max 160)`);
   }
 
+  // ── Rendered <title> length ─────────────────────────────────────────────────
+  if (meta.title) {
+    const renderedTitle = `${meta.seoTitle || meta.title} | Ryno Tools`;
+    if (renderedTitle.length > 60) warn(file, `rendered <title> is ${renderedTitle.length} chars (>60 SERP limit): "${renderedTitle}" — add a shorter seoTitle`);
+  }
+
   // ── Date format ────────────────────────────────────────────────────────────
   if (meta.datePublished && !/^\d{4}-\d{2}-\d{2}$/.test(meta.datePublished)) {
     err(file, `datePublished must be YYYY-MM-DD, got "${meta.datePublished}"`);

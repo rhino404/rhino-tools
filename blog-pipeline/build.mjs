@@ -26,6 +26,25 @@ const SITEMAP = join(ROOT, 'src', 'sitemap.xml');
 const LLMS_TXT = join(ROOT, 'src', 'llms.txt');
 const LLMS_FULL_TXT = join(ROOT, 'src', 'llms-full.txt');
 
+// --check: generate in-memory, compare to disk, exit 1 on any diff — write nothing.
+const CHECK = process.argv.includes('--check');
+const log = CHECK ? () => {} : console.log.bind(console);
+const drifted = [];
+
+function write(filePath, content) {
+  if (CHECK) {
+    const rel = filePath.startsWith(ROOT + '/') ? filePath.slice(ROOT.length + 1) : filePath;
+    let existing;
+    try { existing = readFileSync(filePath, 'utf8'); } catch { existing = null; }
+    if (existing !== content) {
+      drifted.push(rel);
+      console.error(`  drift: ${rel}`);
+    }
+    return;
+  }
+  writeFileSync(filePath, content);
+}
+
 // ── Track config ──────────────────────────────────────────────────────────────
 // heroImage/heroAlt: the WebP wallpaper shown behind the gradient on post heroes,
 // blog cards, and the featured block. Keyed per-track (NOT by slug) so cybersecurity
@@ -209,7 +228,7 @@ if (draftFiles.length === 0) {
   process.exit(0);
 }
 
-mkdirSync(SRC_BLOG_DIR, { recursive: true });
+if (!CHECK) mkdirSync(SRC_BLOG_DIR, { recursive: true });
 
 const bodyHtmlBySlug = new Map(); // used for RSS content:encoded
 
@@ -329,6 +348,7 @@ for (const draft of parsedDrafts) {
 
   const vars = {
     POST_TITLE: meta.title,
+    POST_SEO_TITLE: meta.seoTitle || meta.title,
     POST_SLUG: slug,
     POST_DESCRIPTION: meta.description,
     POST_TRACK_SLUG: track.slug,
@@ -376,9 +396,9 @@ for (const draft of parsedDrafts) {
   const { html: postHtml } = injectChrome(fill(postTemplate, vars), join(outDir, 'index.html'));
   bodyHtmlBySlug.set(slug, bodyHtml);
 
-  mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, 'index.html'), postHtml);
-  console.log(`✅ Built: src/blog/${slug}/index.html`);
+  if (!CHECK) mkdirSync(outDir, { recursive: true });
+  write(join(outDir, 'index.html'), postHtml);
+  log(`✅ Built: src/blog/${slug}/index.html`);
 
   publishedPosts.push({
     slug,
@@ -407,8 +427,8 @@ if (publishedPosts.length === 0) {
 
 // ── Write posts.json ───────────────────────────────────────────────────────────
 publishedPosts.sort((a, b) => b.datePublished.localeCompare(a.datePublished));
-writeFileSync(POSTS_JSON, JSON.stringify(publishedPosts, null, 2));
-console.log(`✅ Updated blog-pipeline/posts.json (${publishedPosts.length} posts)`);
+write(POSTS_JSON, JSON.stringify(publishedPosts, null, 2));
+log(`✅ Updated blog-pipeline/posts.json (${publishedPosts.length} posts)`);
 
 // ── Build blog index ───────────────────────────────────────────────────────────
 function buildCardHtml(post, featured = false) {
@@ -455,10 +475,17 @@ const { html: indexHtml } = injectChrome(fill(indexTemplate, {
   BLOG_CARDS_HTML: cardsHtml,
 }), join(SRC_BLOG_DIR, 'index.html'));
 
-writeFileSync(join(SRC_BLOG_DIR, 'index.html'), indexHtml);
-console.log('✅ Built: src/blog/index.html');
+write(join(SRC_BLOG_DIR, 'index.html'), indexHtml);
+log('✅ Built: src/blog/index.html');
 
 // ── Build RSS feed ─────────────────────────────────────────────────────────────
+// latestModified drives lastBuildDate/lastmod below — deterministic (content-driven),
+// not new Date(), so re-running with unchanged drafts produces no diff (see --check).
+const latestModified = publishedPosts.reduce(
+  (max, p) => { const d = p.dateModified || p.datePublished; return d > max ? d : max; },
+  publishedPosts[0].dateModified || publishedPosts[0].datePublished
+);
+
 const rssItems = publishedPosts.map(p => {
   const fullBody = bodyHtmlBySlug.get(p.slug) || '';
   return `  <item>
@@ -480,21 +507,21 @@ const rssFeed = `<?xml version="1.0" encoding="UTF-8"?>
     <link>https://ryno.tools/blog/</link>
     <description>Study guides and exam prep tips for Ham Radio, Falconry, and CompTIA Security+.</description>
     <language>en-us</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <lastBuildDate>${new Date(latestModified + 'T12:00:00Z').toUTCString()}</lastBuildDate>
     <atom:link href="https://ryno.tools/blog/feed.xml" rel="self" type="application/rss+xml" />
 ${rssItems}
   </channel>
 </rss>`;
 
-writeFileSync(join(SRC_BLOG_DIR, 'feed.xml'), rssFeed);
-console.log('✅ Built: src/blog/feed.xml');
+write(join(SRC_BLOG_DIR, 'feed.xml'), rssFeed);
+log('✅ Built: src/blog/feed.xml');
 
 // ── Update sitemap.xml (managed region) ────────────────────────────────────────
 const sitemapContent = readFileSync(SITEMAP, 'utf8');
 const blogSitemapEntries = [
   `  <url>
     <loc>https://ryno.tools/blog/</loc>
-    <lastmod>${new Date().toISOString().slice(0, 10)}</lastmod>
+    <lastmod>${latestModified}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`,
@@ -507,8 +534,8 @@ const blogSitemapEntries = [
 ].join('\n');
 
 const newSitemap = replaceManagedRegion(sitemapContent, 'blog', blogSitemapEntries);
-writeFileSync(SITEMAP, newSitemap);
-console.log('✅ Updated sitemap.xml (blog region)');
+write(SITEMAP, newSitemap);
+log('✅ Updated sitemap.xml (blog region)');
 
 // ── Update llms.txt (managed region) ──────────────────────────────────────────
 function updateLlms(filePath) {
@@ -525,14 +552,22 @@ function updateLlms(filePath) {
     ].filter(Boolean).join('\n');
   }).join('\n');
   const updated = refreshLlmsStamp(content, replaceManagedRegion(content, 'blog-articles', articlesSection));
-  writeFileSync(filePath, updated);
-  console.log(`✅ Updated ${filePath.split('/').pop()} (blog-articles region)`);
+  write(filePath, updated);
+  log(`✅ Updated ${filePath.split('/').pop()} (blog-articles region)`);
 }
 updateLlms(LLMS_TXT);
 updateLlms(LLMS_FULL_TXT);
 
 // ── Bump CACHE_VERSION in service-worker.js ────────────────────────────────
-bumpServiceWorkerVersion(ROOT);
+if (!CHECK) bumpServiceWorkerVersion(ROOT);
 
-console.log(`\n🎉 Build complete. ${publishedPosts.length} post(s) compiled.`);
-console.log('Review src/blog/ then authorize merge to main when satisfied.\n');
+if (CHECK) {
+  if (drifted.length) {
+    console.error(`\n✗ ${drifted.length} file(s) are stale. Run 'node blog-pipeline/build.mjs' and commit the result.`);
+    process.exit(1);
+  }
+  console.log('✓ All generated blog output is up to date');
+} else {
+  console.log(`\n🎉 Build complete. ${publishedPosts.length} post(s) compiled.`);
+  console.log('Review src/blog/ then authorize merge to main when satisfied.\n');
+}

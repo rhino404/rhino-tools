@@ -1,5 +1,6 @@
 ---
 title: "How to Learn Hiragana: The Complete Beginner's Guide"
+seoTitle: "How to Learn Hiragana: Beginner's Guide"
 slug: how-to-learn-hiragana
 description: "Learn hiragana fast with this beginner's guide: the gojūon chart, all 104 characters explained, a proven study method, and what comes next."
 track: japanese/foundations

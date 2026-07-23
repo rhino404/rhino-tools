@@ -1,5 +1,6 @@
 ---
 title: "What Is Infrastructure as Code? A Plain-English Guide for Developers"
+seoTitle: "What Is Infrastructure as Code?"
 slug: what-is-infrastructure-as-code
 description: "Infrastructure as code lets you define servers, networks, and databases in version-controlled files instead of clicking through consoles. Here's why it matters."
 track: devops/iac

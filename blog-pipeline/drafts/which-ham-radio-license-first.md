@@ -1,5 +1,6 @@
 ---
 title: "Technician vs General vs Extra: Which Ham Radio License Should You Get First?"
+seoTitle: "Technician vs General vs Extra: Which First?"
 slug: which-ham-radio-license-first
 description: "New to ham radio? Learn the difference between Technician, General, and Extra licenses and which one makes sense as your first step."
 track: ham-radio/technician

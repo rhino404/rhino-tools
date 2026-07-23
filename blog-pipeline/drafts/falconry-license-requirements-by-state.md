@@ -1,5 +1,6 @@
 ---
 title: "Falconry License Requirements by State: The Complete US Guide"
+seoTitle: "Falconry License Requirements by State"
 slug: falconry-license-requirements-by-state
 description: "Falconry license requirements vary by state. Learn the dual federal/state permit system, apprentice rules, and state-by-state breakdowns for all 50 states."
 track: falconry/apprentice

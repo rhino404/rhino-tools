@@ -370,6 +370,9 @@ log('[generate-pages] Generating hub pages...');
 for (const [catValue, cat] of Object.entries(content)) {
   if (catValue.startsWith('_')) continue;
   if (cat.handAuthored) continue; // hand-authored hub (e.g. Japanese) — page is maintained by hand, not generated
+  if (cat.hubTitle && cat.hubTitle.length > 60) {
+    console.warn(`[generate-pages] WARN: hubTitle for "${catValue}" is ${cat.hubTitle.length} chars (>60 SERP limit): "${cat.hubTitle}"`);
+  }
   const datasets     = catalog.datasets.filter(d => d.category === catValue);
   const relatedPosts = posts.filter(p => feedCatToValue(p.feedCat) === catValue);
   const raw          = hubPage(catValue, cat, datasets, relatedPosts);

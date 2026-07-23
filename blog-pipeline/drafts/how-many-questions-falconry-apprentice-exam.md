@@ -1,5 +1,6 @@
 ---
 title: "How Many Questions Are on the Falconry Apprentice Exam?"
+seoTitle: "How Many Questions on the Falconry Exam?"
 slug: how-many-questions-falconry-apprentice-exam
 description: "Most states use a 100-question falconry apprentice exam with an 80% passing score. Learn what topics are covered, how to register, and how to prepare."
 track: falconry/apprentice

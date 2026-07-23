@@ -54,6 +54,13 @@ jobs:
       - name: Validate blog drafts
         run: node blog-pipeline/validate.mjs
 
+      - name: Check blog HTML is up to date
+        run: |
+          node blog-pipeline/build.mjs --check || {
+            echo "::error::Generated blog HTML/index/feed/sitemap is stale. Run 'node blog-pipeline/build.mjs' and commit the result."
+            exit 1
+          }
+
       - name: Check blog backlog is in sync
         run: node blog-pipeline/backlog.mjs --check
 

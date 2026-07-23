@@ -1,5 +1,6 @@
 ---
 title: "Symmetric vs. Asymmetric Encryption: A Security+ SY0-701 Primer"
+seoTitle: "Symmetric vs. Asymmetric Encryption"
 slug: symmetric-vs-asymmetric-encryption
 description: "Symmetric vs. asymmetric encryption for CompTIA Security+ SY0-701: key differences, AES, RSA, ECC, TLS hybrid model, and exam-tested scenarios explained."
 track: cybersecurity/sy0-701
