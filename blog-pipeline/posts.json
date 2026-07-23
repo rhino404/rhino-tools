@@ -271,7 +271,7 @@
     "slug": "sy0-701-vs-sy0-801-security-plus",
     "title": "Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now",
     "description": "SY0-801 is coming but not here yet. Learn what changes between Security+ versions, when 801 drops, and why taking SY0-701 now is the right call.",
-    "excerpt": "SY0-801 is in development and drawing early search traffic, but it hasn't launched. Here's what changes between versions, when to expect 801, and why finishing SY0-701 first is the smart move.",
+    "excerpt": "SY0-801 has a tentative preview and GA date circulating now, but CompTIA still hasn't confirmed anything officially. Here's what changes between versions, the current timeline signals, and why finishing SY0-701 first is the smart move.",
     "track": "cybersecurity/sy0-701",
     "trackLabel": "Security+ SY0-701",
     "trackIcon": "🔒",
@@ -287,7 +287,7 @@
       "cybersecurity"
     ],
     "datePublished": "2026-06-13",
-    "dateModified": "2026-06-13",
+    "dateModified": "2026-07-22",
     "readingTime": 6,
     "url": "/blog/sy0-701-vs-sy0-801-security-plus/"
   },

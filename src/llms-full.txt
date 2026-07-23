@@ -1,6 +1,6 @@
 # Ryno Tools — Full Content Guide
 
-Last updated: 2026-07-22
+Last updated: 2026-07-23
 
 Ryno Tools is a free, offline-capable Progressive Web App for certification exam preparation. No login required, no paywalls, no tracking.
 
@@ -193,7 +193,7 @@ Each question includes:
   published: 2026-06-13
   track: falconry/apprentice
   tags: regulations, licensing, apprentice, federal, state
-- [Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now](https://ryno.tools/blog/sy0-701-vs-sy0-801-security-plus/) — SY0-801 is in development and drawing early search traffic, but it hasn't launched. Here's what changes between versions, when to expect 801, and why finishing SY0-701 first is the smart move.
+- [Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now](https://ryno.tools/blog/sy0-701-vs-sy0-801-security-plus/) — SY0-801 has a tentative preview and GA date circulating now, but CompTIA still hasn't confirmed anything officially. Here's what changes between versions, the current timeline signals, and why finishing SY0-701 first is the smart move.
   author: Ask Ryno
   published: 2026-06-13
   track: cybersecurity/sy0-701
