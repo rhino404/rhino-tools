@@ -1,5 +1,6 @@
 ---
 title: "What Can You Actually Do With a Technician License?"
+seoTitle: "What Can You Do With a Technician License?"
 slug: what-can-you-do-technician-license
 description: "Technician license privileges explained: full VHF/UHF access, limited HF bands, repeaters, APRS, satellites, emergency comms, and power limits."
 track: ham-radio/technician

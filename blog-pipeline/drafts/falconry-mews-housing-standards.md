@@ -1,5 +1,6 @@
 ---
 title: "Falconry Mews & Housing Standards Every Apprentice Must Know"
+seoTitle: "Falconry Mews & Housing Standards"
 slug: falconry-mews-housing-standards
 description: "What the falconry apprentice exam tests on mews design, perch types, weathering areas, and housing requirements under federal and state regulations."
 track: falconry/apprentice

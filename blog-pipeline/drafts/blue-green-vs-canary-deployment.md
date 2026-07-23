@@ -1,5 +1,6 @@
 ---
 title: "Blue-Green vs. Canary Deployment: Which Strategy Should You Use?"
+seoTitle: "Blue-Green vs. Canary Deployment"
 slug: blue-green-vs-canary-deployment
 description: "Blue-green and canary deployments both cut release risk, but they work differently. Compare traffic shifting, rollback speed, cost, and blast radius."
 track: devops/cicd

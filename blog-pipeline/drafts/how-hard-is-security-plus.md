@@ -1,5 +1,6 @@
 ---
 title: "How Hard Is the Security+ Exam? An Honest SY0-701 Difficulty Guide"
+seoTitle: "How Hard Is the Security+ SY0-701 Exam?"
 slug: how-hard-is-security-plus
 description: "How hard is Security+? Get the honest answer: exam structure, domain weights, PBQs, realistic study hours, and pass-rate estimates for SY0-701."
 track: cybersecurity/sy0-701

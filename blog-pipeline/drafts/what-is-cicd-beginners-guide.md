@@ -1,5 +1,6 @@
 ---
 title: "What Is CI/CD? A Beginner's Guide to Continuous Integration and Delivery"
+seoTitle: "What Is CI/CD? A Beginner's Guide"
 slug: what-is-cicd-beginners-guide
 description: "CI/CD is the most asked-about DevOps concept in interviews. Learn what CI and CD mean, how pipelines work, and why trunk-based development matters."
 track: devops/core-concepts

@@ -12,6 +12,12 @@
       "maxLength": 100,
       "description": "Human-readable post title. Used in <title>, OG, JSON-LD."
     },
+    "seoTitle": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 47,
+      "description": "Optional shorter title for <title> only (rendered as '{seoTitle} | Ryno Tools', max 60 chars total). Falls back to title. Does not affect <h1>, breadcrumb, or JSON-LD headline."
+    },
     "slug": {
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",

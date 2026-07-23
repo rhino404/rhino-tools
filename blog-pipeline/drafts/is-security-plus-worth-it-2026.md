@@ -1,5 +1,6 @@
 ---
 title: "Is Security+ Worth It in 2026? The Honest ROI Answer"
+seoTitle: "Is Security+ Worth It in 2026?"
 slug: is-security-plus-worth-it-2026
 description: "Is Security+ worth it in 2026? Salary data, DoD 8140 requirements, exam cost, and a clear verdict on who should — and shouldn't — pursue SY0-701."
 track: cybersecurity/sy0-701

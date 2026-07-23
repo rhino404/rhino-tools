@@ -1,5 +1,6 @@
 ---
 title: "Japanese Particles Explained for Beginners: は, が, を, に, へ, で"
+seoTitle: "Japanese Particles Explained: は、が、を、に"
 slug: japanese-particles-guide
 description: "Japanese particles explained for beginners: what は, が, を, に, へ, and で do, why wa and e sound different from their spelling, and how to use each one."
 track: japanese/grammar

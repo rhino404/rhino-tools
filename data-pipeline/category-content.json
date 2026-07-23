@@ -4,7 +4,7 @@
     "slug": "ham-radio",
     "label": "Ham Radio",
     "icon": "📻",
-    "hubTitle": "Ham Radio License Exam Prep — Technician, General & Extra | Ryno Tools",
+    "hubTitle": "Ham Radio Exam Prep — Technician to Extra | Ryno Tools",
     "metaDescription": "Free FCC ham radio license practice for all three levels: Technician (409 questions, current 2026-2030 pool), General (456+), and Amateur Extra (706+). Adaptive quizzes, timed exams, instant explanations — no login required.",
     "ogImage": "https://ryno.tools/images/blog/ham-radio-blog-hero.webp",
     "headline": "Ham Radio License Exam Prep",
@@ -34,7 +34,7 @@
       },
       {
         "q": "How hard is the ham radio Technician exam?",
-        "a": "The FCC Technician exam has 35 questions drawn from a pool of 409 published questions (the current 2026-2030 pool, in effect since July 1, 2026). Most people pass after 10–20 hours of study. The exam covers basic electronics, radio regulations (FCC Part 97), operating procedures, and safety. Because the full question pool is publicly available, focused practice with a tool like Ryno Tools is the most efficient preparation strategy. The passing score is 74% (26 out of 35 correct)."
+        "a": "Most people pass the FCC Technician exam after 10–20 hours of study. It draws 35 questions from a published pool of 409 questions (the current 2026-2030 pool, in effect since July 1, 2026) and requires 74% (26 of 35 correct) to pass. The exam covers basic electronics, radio regulations (FCC Part 97), operating procedures, and safety. Because the full question pool is publicly available, focused practice with a tool like Ryno Tools is the most efficient preparation strategy."
       },
       {
         "q": "How many questions are on the ham radio Technician exam?",
@@ -69,7 +69,7 @@
     "slug": "falconry",
     "label": "Falconry",
     "icon": "🦅",
-    "hubTitle": "Falconry Apprentice Exam Prep — Raptor Biology, Regulations & Housing | Ryno Tools",
+    "hubTitle": "Falconry Exam Prep — Biology & Regulations | Ryno Tools",
     "metaDescription": "Free falconry apprentice exam practice: 398+ questions on raptor biology, mews housing standards, federal regulations (50 CFR Part 21), health, and hunting ethics. No login required.",
     "ogImage": "https://ryno.tools/images/blog/falconry-blog-hero.webp",
     "headline": "Falconry Apprentice Exam Prep",
@@ -183,7 +183,7 @@
     "slug": "devops",
     "label": "DevOps",
     "icon": "⚙️",
-    "hubTitle": "DevOps Interview Prep — Linux, Networking, CI/CD, IaC, Cloud & Observability | Ryno Tools",
+    "hubTitle": "DevOps Interview Prep — Linux to Cloud | Ryno Tools",
     "metaDescription": "Free DevOps interview prep: 403 questions across 8 tracks — Linux, networking, CI/CD pipelines, IaC, cloud platforms, observability, containers, and Kubernetes. No login required.",
     "ogImage": "https://ryno.tools/images/blog/devops-blog-hero.webp",
     "headline": "DevOps Interview & Career Prep",

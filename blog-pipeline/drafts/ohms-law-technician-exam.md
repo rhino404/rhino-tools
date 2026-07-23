@@ -1,5 +1,6 @@
 ---
 title: "Ohm's Law Made Simple for the Ham Radio Technician Exam"
+seoTitle: "Ohm's Law for the Technician Exam"
 slug: ohms-law-technician-exam
 description: "Learn Ohm's Law for the ham radio Technician exam: V=IR explained with examples, memory tricks, and the exact question types the FCC tests."
 track: ham-radio/technician

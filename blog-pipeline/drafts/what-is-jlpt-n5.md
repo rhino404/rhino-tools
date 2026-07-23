@@ -1,5 +1,6 @@
 ---
 title: "What Is JLPT N5? The Beginner's Entry Point to Japanese Proficiency"
+seoTitle: "What Is JLPT N5?"
 slug: what-is-jlpt-n5
 description: "JLPT N5 is the easiest level of Japan's official language test. Learn what N5 requires, how the test works, scoring, study time, and whether it's worth taking."
 track: japanese/foundations

@@ -1,5 +1,6 @@
 ---
 title: "What Changed in the 2026-2030 FCC Technician Question Pool"
+seoTitle: "What Changed in the 2026 Technician Pool"
 slug: 2026-technician-question-pool-changes
 description: "The 2026-2030 Technician question pool took effect July 1, 2026. See what changed, which subelements were revised, and how to study the new questions."
 track: ham-radio/technician
