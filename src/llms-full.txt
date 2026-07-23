@@ -1,6 +1,6 @@
 # Ryno Tools — Full Content Guide
 
-Last updated: 2026-07-22
+Last updated: 2026-07-23
 
 Ryno Tools is a free, offline-capable Progressive Web App for certification exam preparation. No login required, no paywalls, no tracking.
 
@@ -29,7 +29,7 @@ Hub: https://ryno.tools/falconry/
 
 Hub: https://ryno.tools/security-plus/
 
-  - **Security+ SY0-701** (100+ questions): 100 practice questions aligned to CompTIA Security+ SY0-701 objectives: threats and vulnerabilities, cryptography, access control, network security, incident response, and governance and compliance.
+  - **Security+ SY0-701** (314+ questions): 314 practice questions aligned to CompTIA Security+ SY0-701 objectives: threats and vulnerabilities, cryptography, access control, network security, incident response, and governance and compliance.
 
 ### DevOps
 

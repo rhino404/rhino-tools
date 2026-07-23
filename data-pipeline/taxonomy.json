@@ -4,17 +4,37 @@
     "cybersecurity": {
       "tags": [
         "access control",
+        "application security",
+        "asset management",
         "authentication",
+        "automation",
+        "cloud security",
+        "compliance",
         "cryptography",
+        "data protection",
+        "disaster recovery",
+        "forensics",
+        "governance",
+        "hardening",
+        "incident response",
         "malware",
+        "mitigation techniques",
+        "monitoring",
         "network security",
         "physical security",
         "risk",
-        "social engineering"
+        "security assessment",
+        "security awareness",
+        "security controls",
+        "security principles",
+        "social engineering",
+        "third-party risk",
+        "threat intelligence",
+        "vulnerability management",
+        "zero trust"
       ],
-      "singletons": [
-        "authentication"
-      ]
+      "singletons": [],
+      "_note_cybersecurity": "Expanded 2026-07-22 (SEO audit P1: SY0-701 dataset grown from 100 to ~300+ questions, remapped to the 5 official SY0-701 domains). 21 tags added to cover Security Architecture, Security Operations, and Security Program Management objectives that the original 8-tag vocabulary didn't reach."
     },
     "falconry": {
       "tags": [
