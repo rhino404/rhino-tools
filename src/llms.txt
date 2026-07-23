@@ -1,7 +1,7 @@
 # Ryno Tools
 
 > Ryno Tools is a free, offline-capable microlearning platform for certification exam prep and language learning.
-> Last updated: 2026-07-22. No login, no paywall — all content is freely accessible.
+> Last updated: 2026-07-23. No login, no paywall — all content is freely accessible.
 > Study ham radio (Technician, General, Extra class), falconry apprentice licensing,
 > CompTIA Security+ SY0-701, and DevOps through adaptive flashcard quizzes and timed exam simulations.
 > Learn Japanese through a structured curriculum following Japan's 6-3-3 school system.
@@ -104,7 +104,7 @@ Three active-recall modes: Learn (flashcard), Match (multiple-choice), Type (rom
   published: 2026-06-13
   track: falconry/apprentice
   tags: regulations, licensing, apprentice, federal, state
-- [Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now](https://ryno.tools/blog/sy0-701-vs-sy0-801-security-plus/) — SY0-801 is in development and drawing early search traffic, but it hasn't launched. Here's what changes between versions, when to expect 801, and why finishing SY0-701 first is the smart move.
+- [Security+ SY0-701 vs SY0-801: What Changes and Why You Should Test Now](https://ryno.tools/blog/sy0-701-vs-sy0-801-security-plus/) — SY0-801 has a tentative preview and GA date circulating now, but CompTIA still hasn't confirmed anything officially. Here's what changes between versions, the current timeline signals, and why finishing SY0-701 first is the smart move.
   author: Ask Ryno
   published: 2026-06-13
   track: cybersecurity/sy0-701
