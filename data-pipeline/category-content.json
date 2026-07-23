@@ -129,11 +129,11 @@
     "label": "Security+",
     "icon": "🔒",
     "hubTitle": "CompTIA Security+ SY0-701 Exam Prep | Ryno Tools",
-    "metaDescription": "Free CompTIA Security+ SY0-701 practice questions covering threats, cryptography, access control, network security, incident response, and governance. No login required.",
+    "metaDescription": "Free CompTIA Security+ SY0-701 practice: 314 questions covering threats, cryptography, access control, network security, incident response, and governance. No login required.",
     "ogImage": "https://ryno.tools/images/blog/security-plus-blog-hero.webp",
     "headline": "CompTIA Security+ SY0-701 Exam Prep",
     "tagline": "Practice questions aligned to the current CompTIA Security+ SY0-701 objectives — threats, cryptography, network security, and incident response.",
-    "answerSummary": "CompTIA Security+ SY0-701 covers five exam domains: threats and vulnerabilities, cryptography and PKI, access control and identity management, network security, and incident response and governance. Ryno Tools has 100 practice questions aligned to the official exam objectives. Security+ SY0-701 satisfies the DoD 8570/8140 baseline certification requirement.",
+    "answerSummary": "CompTIA Security+ SY0-701 covers five exam domains: threats and vulnerabilities, cryptography and PKI, access control and identity management, network security, and incident response and governance. Ryno Tools has 314 practice questions aligned to the official exam objectives. Security+ SY0-701 satisfies the DoD 8570/8140 baseline certification requirement.",
     "keywords": [
       "comptia security plus exam prep",
       "security+ sy0-701 practice test",
@@ -149,7 +149,7 @@
       "https://www.wikidata.org/wiki/Q608937"
     ],
     "added": "2024-01-01",
-    "lastModified": "2026-06-07",
+    "lastModified": "2026-07-22",
     "isNew": false,
     "faq": [
       {
@@ -170,12 +170,12 @@
       }
     ],
     "subcategoryBlurbs": {
-      "security+ sy0-701": "100 practice questions aligned to CompTIA Security+ SY0-701 objectives: threats and vulnerabilities, cryptography, access control, network security, incident response, and governance and compliance."
+      "security+ sy0-701": "314 practice questions aligned to CompTIA Security+ SY0-701 objectives: threats and vulnerabilities, cryptography, access control, network security, incident response, and governance and compliance."
     },
     "intro": [
       "CompTIA Security+ is the industry-standard entry-to-mid-level cybersecurity certification. SY0-701, released in November 2023, is the current active version and is expected to remain so through late 2026. It satisfies the DoD 8570/8140 baseline certification requirement for IAT Level II and IAM Level I roles, making it a gateway credential for government, contractor, and enterprise IT security positions.",
       "The exam tests five domains: General Security Concepts, Threats and Vulnerabilities, Security Architecture, Security Operations, and Security Program Management. High-weight topics include network security architecture, cryptography and PKI, identity and access management, vulnerability scanning and analysis, and incident response procedures.",
-      "Ryno Tools' 100 Security+ practice questions are aligned to the official exam objectives and tagged by domain. Each question includes a detailed explanation of why the correct answer is right and why each distractor is wrong — the explanatory feedback format that the research shows improves retention over simple answer-checking."
+      "Ryno Tools' 314 Security+ practice questions are aligned to the official exam objectives and tagged by domain. Each question includes a detailed explanation of why the correct answer is right and why each distractor is wrong — the explanatory feedback format that the research shows improves retention over simple answer-checking."
     ]
   },
 
