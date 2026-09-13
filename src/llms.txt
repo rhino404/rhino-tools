@@ -1,7 +1,7 @@
 # Ryno Tools
 
 > Ryno Tools is a free, offline-capable microlearning platform for certification exam prep and language learning.
-> Last updated: 2026-07-23. No login, no paywall — all content is freely accessible.
+> Last updated: 2026-09-13. No login, no paywall — all content is freely accessible.
 > Study ham radio (Technician, General, Extra class), falconry apprentice licensing,
 > CompTIA Security+ SY0-701, and DevOps through adaptive flashcard quizzes and timed exam simulations.
 > Learn Japanese through a structured curriculum following Japan's 6-3-3 school system.
@@ -29,6 +29,8 @@
 
 Hub: https://ryno.tools/japanese/
 
+Kana Wordle: https://ryno.tools/japanese/wordle/ — free daily 4-kana hiragana word game with an always-on English clue, romaji or kana-keyboard input, learner hints (same row ↕ / same column ↔ / voicing-size ≈), unlimited practice and 3-kana easy mode, streak stats, and post-game word cards (kanji, romaji, meaning, example, pronunciation). JLPT N5/N4 vocabulary.
+
 Structured curriculum following Japan's 6-3-3 school system (13 path nodes: 1 Foundations + 6 Elementary + 3 Junior High + 3 High School). Currently available:
 
 - Foundations: Hiragana (104 characters with vivid mnemonics, gojūon grid), Katakana (104 characters with loanword examples)
@@ -49,6 +51,11 @@ Three active-recall modes: Learn (flashcard), Match (multiple-choice), Type (rom
 ## Articles
 
 <!-- blog-articles:start -->
+- [Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day](https://ryno.tools/blog/kana-wordle-learn-japanese-words/) — Kana Wordle is a free daily hiragana word puzzle with an English clue and hints that explain every miss in terms of the kana table. Here is why one puzzle a day works, how to read the hints as a lesson, and a 4-week plan.
+  author: Ask Ryno
+  published: 2026-09-13
+  track: japanese/foundations
+  tags: kana-wordle, hiragana, vocabulary, jlpt-n5, study-tips, word-games
 - [Blue-Green vs. Canary Deployment: Which Strategy Should You Use?](https://ryno.tools/blog/blue-green-vs-canary-deployment/) — Blue-green flips traffic instantly between two environments. Canary shifts it gradually to a small slice of users. Here's how the two strategies actually compare — and when to use each.
   author: Ask Ryno
   published: 2026-07-22

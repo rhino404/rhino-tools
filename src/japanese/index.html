@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5" />
 
   <title>Learn Japanese — From Zero to High School | Ryno Tools</title>
-  <meta name="description" content="Free Japanese learning study tools — hiragana, katakana, 1,026 kyōiku kanji, and JLPT N5 grammar organized by Japan's 6-3-3 school system. Vivid mnemonics, active recall, works offline. No login required." />
-  <meta name="keywords" content="learn japanese, hiragana, katakana, kanji grade 1, kyoiku kanji, learn japanese free, japanese for beginners, japanese school levels" />
+  <meta name="description" content="Free Japanese learning study tools — hiragana, katakana, 1,026 kyōiku kanji, JLPT N5 grammar, and Kana Wordle, a daily Japanese word game. Vivid mnemonics, active recall, works offline. No login required." />
+  <meta name="keywords" content="learn japanese, hiragana, katakana, kanji grade 1, kyoiku kanji, learn japanese free, japanese for beginners, japanese school levels, japanese wordle, kana wordle" />
   <meta name="author" content="Ryno Tools" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
   <link rel="canonical" href="https://ryno.tools/japanese/" />
@@ -25,7 +25,7 @@
 
   <meta property="og:site_name" content="Ryno Tools" />
   <meta property="og:title" content="Learn Japanese — Hiragana, Katakana &amp; Vocabulary" />
-  <meta property="og:description" content="Vivid mnemonics, active-recall games, and progress tracking across hiragana, katakana, and vocabulary. Free, no login." />
+  <meta property="og:description" content="Vivid mnemonics, active-recall games, a daily Kana Wordle puzzle, and progress tracking across hiragana, katakana, and vocabulary. Free, no login." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ryno.tools/japanese/" />
   <meta property="og:locale" content="en_US" />
@@ -51,9 +51,9 @@
 
 <!-- chrome-assets:start -->
   <link rel="stylesheet" href="/css/theme.css?v=7978a3ce" />
-  <link rel="stylesheet" href="/css/chrome.css?v=e8580f28" />
+  <link rel="stylesheet" href="/css/chrome.css?v=9221ebe3" />
 <!-- chrome-assets:end -->
-  <link rel="stylesheet" href="/css/japanese.css?v=20260614c" />
+  <link rel="stylesheet" href="/css/japanese.css?v=20260912" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
@@ -75,7 +75,7 @@
     "name": "Learn Japanese — From Zero to High School",
     "description": "Free Japanese learning study tools — hiragana, katakana, 1,026 kyōiku kanji, and JLPT N5 grammar organized by Japan's 6-3-3 school system. Vivid mnemonics, active recall, works offline. No login required.",
     "url": "https://ryno.tools/japanese/",
-    "dateModified": "2026-06-11",
+    "dateModified": "2026-09-12",
     "publisher": {
       "@type": "Organization",
       "name": "Ryno Tools",
@@ -93,6 +93,11 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is there a Japanese Wordle on Ryno Tools?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — Kana Wordle is a free daily Japanese word game. Guess the 4-kana hiragana word in 6 tries with an English clue, type romaji or tap a kana keyboard, and get learner hints that teach the kana table. Practice mode is unlimited." }
+      },
       {
         "@type": "Question",
         "name": "What order should I learn Japanese scripts?",
@@ -133,7 +138,8 @@
       { "@type": "ListItem", "position": 3, "item": { "@type": "Course", "name": "Kanji — Grade 1", "description": "80 kyōiku kanji taught in Japanese first grade: numbers, nature, people, and daily life.", "url": "https://ryno.tools/japanese/", "provider": { "@type": "Organization", "name": "Ryno Tools" } } },
       { "@type": "ListItem", "position": 4, "item": { "@type": "Course", "name": "Vocabulary I", "description": "24 core words: greetings, colors, and everyday vocabulary to start speaking immediately.", "url": "https://ryno.tools/japanese/", "provider": { "@type": "Organization", "name": "Ryno Tools" } } },
       { "@type": "ListItem", "position": 5, "item": { "@type": "Course", "name": "Numbers & Counters", "description": "50 items covering 1–10,000, essential counters (人, 本, 枚), time, and days of the week.", "url": "https://ryno.tools/japanese/", "provider": { "@type": "Organization", "name": "Ryno Tools" } } },
-      { "@type": "ListItem", "position": 6, "item": { "@type": "Course", "name": "Sentences I", "description": "40 N5 grammar patterns: AはBです, question forms, 6 core particles, and demonstratives.", "url": "https://ryno.tools/japanese/", "provider": { "@type": "Organization", "name": "Ryno Tools" } } }
+      { "@type": "ListItem", "position": 6, "item": { "@type": "Course", "name": "Sentences I", "description": "40 N5 grammar patterns: AはBです, question forms, 6 core particles, and demonstratives.", "url": "https://ryno.tools/japanese/", "provider": { "@type": "Organization", "name": "Ryno Tools" } } },
+      { "@type": "ListItem", "position": 7, "item": { "@type": "WebApplication", "name": "Kana Wordle", "description": "Daily 4-kana hiragana word game with an English clue, kana keyboard, and learner hints.", "url": "https://ryno.tools/japanese/wordle/", "applicationCategory": "GameApplication" } }
     ]
   }
   </script>
@@ -173,6 +179,7 @@
             <a href="/security-plus/">Security+</a>
             <a href="/devops/">DevOps</a>
             <a href="/japanese/" aria-current="page">Japanese</a>
+            <a href="/japanese/wordle/" class="nav-dropdown-sub">Kana Wordle</a>
           </div>
         </div>
         <a href="/blog/">Blog</a>
@@ -205,6 +212,15 @@
         <h1>Learn Japanese</h1>
         <p class="jp-hero-tagline">From zero to high school — one level at a time.</p>
       </section>
+
+      <a href="/japanese/wordle/" class="jp-game-card">
+        <span class="jp-game-card-icon" aria-hidden="true">🎯</span>
+        <span class="jp-game-card-body">
+          <strong>Kana Wordle</strong>
+          <span>Today's 4-kana word — guess it in 6 tries, learn it for good.</span>
+        </span>
+        <span class="jp-game-card-cta">Play →</span>
+      </a>
 
       <!-- Back button: shown when navigated into a level or skill -->
       <button id="jp-home-back-btn" class="jp-back-btn" hidden>← Back</button>
@@ -287,6 +303,11 @@
       <details>
         <summary>How long does it take to learn hiragana?</summary>
         <p>Most learners can recognize all 46 base hiragana characters in one to two weeks with daily 15-minute sessions. The full set — including voiced marks (dakuten: が, ざ, だ, ば) and combination characters (きゃ, しゅ, ちょ) — totals 104 characters and typically takes three to four weeks to fully master.</p>
+      </details>
+
+      <details>
+        <summary>Is there a Japanese Wordle here?</summary>
+        <p>Yes — <a href="/japanese/wordle/">Kana Wordle</a> is a free daily word game. Guess the 4-kana hiragana word in 6 tries using an English clue; type romaji or tap the kana keyboard. Learner hints show when your kana shares a row, column, or base character with the answer, so every miss teaches the kana table. Practice and Easy (3-kana) modes are unlimited.</p>
       </details>
 
       <details>

@@ -33,5 +33,20 @@
       "type": "image/png",
       "form_factor": "narrow"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kana Wordle",
+      "short_name": "Wordle",
+      "description": "Today's Japanese word puzzle",
+      "url": "/japanese/wordle/?utm_source=pwa_shortcut",
+      "icons": [
+        {
+          "src": "/images/favicon-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

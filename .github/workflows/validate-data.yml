@@ -79,3 +79,5 @@ jobs:
 
       - name: Run Japanese game tests
         run: node --test src/japanese/tests/*.test.mjs
+      - name: Check Kana Wordle schedule
+        run: node data-pipeline/wordle-schedule.mjs --check

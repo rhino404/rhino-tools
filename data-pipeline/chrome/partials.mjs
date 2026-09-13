@@ -60,6 +60,7 @@ export function renderHeader(active) {
             <a href="/security-plus/"${curDrop('cybersecurity')}>Security+</a>
             <a href="/devops/"${curDrop('devops')}>DevOps</a>
             <a href="/japanese/"${curDrop('japanese')}>Japanese</a>
+            <a href="/japanese/wordle/" class="nav-dropdown-sub">Kana Wordle</a>
           </div>
         </div>
         <a href="/blog/"${cur('blog')}>Blog</a>

@@ -90,6 +90,8 @@ If you are working toward the JLPT N5 proficiency level, reading ability in both
 
 ## Frequently asked questions
 
+Whichever script you tackle first, the fastest way to make it automatic is to use it every day. [Kana Wordle](https://ryno.tools/japanese/wordle/) is a free daily hiragana word puzzle: guess the 4-kana word in 6 tries, with an English clue and hints that point you to the right row or column of the kana chart when you miss.
+
 ## Is hiragana or katakana harder to learn?
 
 Most learners find hiragana marginally harder to learn from scratch because the rounded strokes are more varied and the characters are more visually distinct from each other. Katakana, with its angular forms, can look similar across characters (ソ and ン, or シ and ツ, are classic confusion pairs). In practice, the difficulty difference is small — what matters more is the order: learn hiragana to solid recognition before starting katakana.

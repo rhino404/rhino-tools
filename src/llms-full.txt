@@ -1,6 +1,6 @@
 # Ryno Tools — Full Content Guide
 
-Last updated: 2026-07-23
+Last updated: 2026-09-13
 
 Ryno Tools is a free, offline-capable Progressive Web App for certification exam preparation. No login required, no paywalls, no tracking.
 
@@ -82,6 +82,10 @@ Three active-recall practice modes per skill:
 
 Progress tracked per skill in browser localStorage. Mastery threshold: 3 correct answers per item. No account required, no server calls.
 
+### Kana Wordle (daily game)
+
+https://ryno.tools/japanese/wordle/ — a free daily Japanese Wordle for beginners. One 4-kana hiragana word per day, 6 guesses, English clue always shown. Input by romaji (ka → か, kya → きゃ, tt → っ, nn → ん) or an on-screen gojūon kana keyboard with a ゛゜小 modifier key. Feedback: green (right kana, right spot), yellow (in the word, wrong spot), gray (absent), plus learner hints — ≈ same base kana with different voicing/size (た→だ, つ→っ), ↕ same consonant row, ↔ same vowel column. Any well-formed hiragana guess is accepted; guesses that are real words show their meaning. Unlimited Practice mode and a 3-kana Easy mode; missed words resurface more often. Post-game word card with kanji, romaji, meaning, example sentence, and browser pronunciation. Streak, win %, and guess distribution stored in localStorage; spoiler-free emoji share. Word list: 415 four-kana + 131 three-kana JLPT N5/N4 words, hand-authored.
+
 ## How the App Works
 
 ### Study Mode
@@ -138,6 +142,11 @@ Each question includes:
 ## Articles
 
 <!-- blog-articles:start -->
+- [Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day](https://ryno.tools/blog/kana-wordle-learn-japanese-words/) — Kana Wordle is a free daily hiragana word puzzle with an English clue and hints that explain every miss in terms of the kana table. Here is why one puzzle a day works, how to read the hints as a lesson, and a 4-week plan.
+  author: Ask Ryno
+  published: 2026-09-13
+  track: japanese/foundations
+  tags: kana-wordle, hiragana, vocabulary, jlpt-n5, study-tips, word-games
 - [Blue-Green vs. Canary Deployment: Which Strategy Should You Use?](https://ryno.tools/blog/blue-green-vs-canary-deployment/) — Blue-green flips traffic instantly between two environments. Canary shifts it gradually to a small slice of users. Here's how the two strategies actually compare — and when to use each.
   author: Ask Ryno
   published: 2026-07-22

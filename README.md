@@ -20,6 +20,8 @@ Free, no-login, offline-capable exam prep for licensing and certification. Adapt
 | DevOps | Core Concepts · Containers & K8s · Linux · Networking · CI/CD · IaC · Cloud · Observability |
 <!-- TRACKS-END -->
 
+**Japanese** (hand-authored, `src/japanese/`): hiragana, katakana, Grade-1 kanji, vocabulary, numbers, sentences — and **[Kana Wordle](https://ryno.tools/japanese/wordle/)**, a daily 4-kana hiragana word game.
+
 ---
 
 ## Features
