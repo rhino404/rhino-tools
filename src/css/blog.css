@@ -582,6 +582,15 @@ body.light-mode .blog-sources a { color: var(--color-primary-dark); }
 body.dark-mode .blog-related { border-color: rgba(255,255,255,0.1); }
 body.light-mode .blog-related { border-color: rgba(0,0,0,0.1); }
 
+/* Links here sit outside .blog-body — style them the same way (incl. :visited) so they don't
+   fall back to browser default blue/purple, which is near-invisible on the dark theme. */
+.blog-related a { text-decoration: underline; text-underline-offset: 2px; }
+.blog-related li { margin-bottom: 0.4rem; }
+body.dark-mode .blog-related a, body.dark-mode .blog-related a:visited { color: var(--color-primary-light); }
+body.dark-mode .blog-related a:hover { color: #fff; }
+body.light-mode .blog-related a, body.light-mode .blog-related a:visited { color: var(--color-primary-dark); }
+body.light-mode .blog-related a:hover { color: var(--color-primary); }
+
 .blog-related h2 {
   font-family: var(--font-headline);
   font-size: 1rem;
