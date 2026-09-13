@@ -3,10 +3,10 @@
 // This file only wires them to the page: input, rendering, animation, modals, share, TTS, analytics.
 
 import {
-  tokenize, flush, cycleVariant, KEYBOARD_COLUMNS, splitKana, kanaInfo,
+  tokenize, flush, cycleVariant, variantsOf, KEYBOARD_COLUMNS, splitKana, kanaInfo,
 } from '../games/kana.js';
 import {
-  createWordleGame, dayIndexFor, puzzleNumber, msUntilLocalMidnight, answerIdForDay, localDayNumber,
+  createWordleGame, evaluateGuess, dayIndexFor, puzzleNumber, msUntilLocalMidnight, answerIdForDay, localDayNumber,
   recordDailyResult, effectiveStreak, winRate, pickPracticeWord, buildShareText, winMessage, MAX_GUESSES,
 } from '../games/wordleEngine.js';
 import { createStore, ensureDaily, recordWord, markWordSeen, pushRecent } from '../games/wordleStore.js';
@@ -223,11 +223,23 @@ function renderKeyboard() {
   mk('wd-key--enter', 'Enter', 'Submit guess', 'enter');
 }
 
+const KEY_RANK = { absent: 1, close: 2, present: 3, correct: 4 };
+// Keys show their own kana's state; a corner dot reports the best-known state of any
+// voiced/small VARIANT (が, っ …) that has no key of its own — without saying which one.
 function renderKeyStates() {
   const ks = game.keyStates;
   el.kb.querySelectorAll('.wd-key[data-kana]').forEach(b => {
-    const s = ks[b.dataset.kana];
+    const k = b.dataset.kana;
+    const s = ks[k];
     if (s) b.dataset.state = s; else delete b.dataset.state;
+    let best = null;
+    for (const v of variantsOf(k)) {
+      if (v === k || !ks[v]) continue;
+      if (!best || KEY_RANK[ks[v]] > KEY_RANK[best]) best = ks[v];
+    }
+    if (best) b.dataset.variant = best; else delete b.dataset.variant;
+    const label = `${k} ${kanaInfo(k).romaji}` + (s ? `, ${s}` : '') + (best ? `, a variant of ${k} is ${best}` : '');
+    b.setAttribute('aria-label', label);
   });
 }
 
@@ -398,20 +410,37 @@ function openModal(title, html, opts = {}) {
 }
 
 function openHelp() {
-  const ex = (kana, state, hint) => `<span class="wd-tile" data-state="${state}"${hint ? ` data-hint="${hint}"` : ''} lang="ja">${kana}</span>`;
+  const len = game ? game.length : 4;
+  const answer = 'がっこう';
+  const row = (guess) => `<div class="wd-example-row" role="img" aria-label="Example guess ${guess} against ${answer}">` +
+    evaluateGuess([...guess], [...answer]).map(t =>
+      `<span class="wd-tile" data-state="${t.state}"${t.hint ? ` data-hint="${t.hint}"` : ''} lang="ja">${t.kana}</span>`).join('') + '</div>';
   openModal('How to play', `
-    <p>Guess the <b>${game ? game.length : 4}-kana</b> Japanese word in <b>6 tries</b>. The English clue is always shown.</p>
-    <p>Type romaji — <kbd class="wd-kbd">ka</kbd> → か, <kbd class="wd-kbd">kya</kbd> → きゃ, <kbd class="wd-kbd">tt</kbd> → っ, <kbd class="wd-kbd">nn</kbd> → ん — or tap the kana keyboard. The <b>゛゜小</b> key cycles the last kana (か→が, は→ば→ぱ, つ→っ). Small kana like ゃ and っ are their own tile.</p>
-    <h3>Tile colours</h3>
-    <div class="wd-legend">
-      <div class="wd-legend-row">${ex('か', 'correct')} Right kana, right spot.</div>
-      <div class="wd-legend-row">${ex('の', 'present')} Right kana, wrong spot.</div>
-      <div class="wd-legend-row">${ex('す', 'absent')} Not in the word.</div>
-      <div class="wd-legend-row">${ex('た', 'absent', 'close')} Right base kana, wrong voicing or size (た → だ, つ → っ).</div>
-      <div class="wd-legend-row">${ex('き', 'absent', 'row')} Answer kana here is in the same consonant row (き → か).</div>
-      <div class="wd-legend-row">${ex('ま', 'absent', 'col')} Answer kana here is in the same vowel column (ま → か).</div>
-    </div>
-    <p>A new word every day at midnight. <b>Practice</b> gives unlimited extra words; <b>Easy</b> uses 3-kana words. Turn off the ↕ ↔ hints or hide the clue in Settings.</p>
+    <p class="wd-help-lead">Guess the <b>${len}-kana</b> Japanese word in <b>6 tries</b>. The English clue is always shown.</p>
+
+    <h3>Type romaji, or tap the kana keyboard</h3>
+    <ul class="wd-help-list">
+      <li><span class="wd-pair"><kbd class="wd-kbd">ka</kbd> → か</span> <span class="wd-pair"><kbd class="wd-kbd">kya</kbd> → きゃ</span> <span class="wd-pair"><kbd class="wd-kbd">tt</kbd> → っ</span> <span class="wd-pair"><kbd class="wd-kbd">nn</kbd> → ん</span></li>
+      <li>Small kana (ゃ ゅ ょ っ) are their own tile.</li>
+      <li>The <b>゛゜小</b> key cycles the last tile: か → が, は → ば → ぱ, つ → っ.</li>
+    </ul>
+
+    <h3>Reading the tiles <span class="wd-help-answer">answer: <b lang="ja">${answer}</b></span></h3>
+    ${row('たっこい')}
+    <ul class="wd-help-caption">
+      <li><b lang="ja">っ こ</b> green — right kana, right spot.</li>
+      <li><b lang="ja">た</b> ↔ — the answer here (が) is in the same <b>vowel column</b>.</li>
+      <li><b lang="ja">い</b> ↕ — the answer here (う) is in the same <b>consonant row</b>.</li>
+    </ul>
+    ${row('かこいん')}
+    <ul class="wd-help-caption">
+      <li><b lang="ja">か</b> ≈ — right base kana, wrong voicing or size: the answer is が.</li>
+      <li><b lang="ja">こ</b> yellow — in the word, but not in this spot.</li>
+      <li><b lang="ja">い ん</b> gray — not in the word.</li>
+    </ul>
+    <p class="wd-help-caption-note">A dot on a keyboard key means one of its variants (が, っ …) has a known state.</p>
+
+    <p class="wd-help-foot">New word every midnight · <b>Practice</b> is unlimited · <b>Easy</b> uses 3 kana · hints and the clue can be switched off in Settings.</p>
   `);
 }
 
@@ -576,7 +605,7 @@ function openWords() {
       <button type="button" data-say="${esc(w.word)}" aria-label="Listen to ${esc(w.reading)}">🔊</button>
     </div>`).join('') : '<p class="wd-empty">Play a round — every word you meet is saved here.</p>';
   const { modal, body } = openModal('My words', `
-    <p class="wd-card-note">${rows.length} words met · ${missedCount} to review</p>
+    <p class="wd-card-note">${rows.length} ${rows.length === 1 ? 'word' : 'words'} met · ${missedCount} to review</p>
     <div class="wd-words">${list}</div>
     <div class="wd-actions">
       ${missedCount ? '<button class="wd-btn wd-btn--primary" id="wd-practice-missed">Practice missed words</button>' : ''}
