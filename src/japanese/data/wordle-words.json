@@ -1,0 +1,3902 @@
+{
+  "version": "1.0",
+  "id": "wordle-words",
+  "epoch": "2026-10-01",
+  "words": [
+    {
+      "id": "kw-kanojo",
+      "word": "かのじょ",
+      "reading": "kanojo",
+      "kanji": "彼女",
+      "meaning": "she; her; girlfriend",
+      "clue": "The pronoun for a woman who is not the speaker or listener",
+      "example": {
+        "ja": "かのじょはがくせいです。",
+        "en": "She is a student."
+      },
+      "pos": "pronoun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4,
+      "vocabId": "vocab-kanojo"
+    },
+    {
+      "id": "kw-gakusei",
+      "word": "がくせい",
+      "reading": "gakusei",
+      "kanji": "学生",
+      "meaning": "student",
+      "clue": "Someone enrolled at a school or university",
+      "example": {
+        "ja": "わたしはがくせいです。",
+        "en": "I am a student."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people",
+        "school"
+      ],
+      "length": 4,
+      "vocabId": "vocab-gakusei"
+    },
+    {
+      "id": "kw-sensei",
+      "word": "せんせい",
+      "reading": "sensei",
+      "kanji": "先生",
+      "meaning": "teacher",
+      "clue": "The person who stands at the front of a classroom",
+      "example": {
+        "ja": "せんせいはほんをよみます。",
+        "en": "The teacher reads a book."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people",
+        "school"
+      ],
+      "length": 4,
+      "vocabId": "vocab-sensei"
+    },
+    {
+      "id": "kw-tomodachi",
+      "word": "ともだち",
+      "reading": "tomodachi",
+      "kanji": "友達",
+      "meaning": "friend",
+      "clue": "A person you like spending time with, not family",
+      "example": {
+        "ja": "ともだちとごはんをたべます。",
+        "en": "I eat a meal with my friend."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4,
+      "vocabId": "vocab-tomodachi"
+    },
+    {
+      "id": "kw-ookii",
+      "word": "おおきい",
+      "reading": "ookii",
+      "kanji": "大きい",
+      "meaning": "big; large",
+      "clue": "The opposite of small",
+      "example": {
+        "ja": "これはおおきいいえです。",
+        "en": "This is a big house."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4,
+      "vocabId": "vocab-ookii"
+    },
+    {
+      "id": "kw-chiisai",
+      "word": "ちいさい",
+      "reading": "chiisai",
+      "kanji": "小さい",
+      "meaning": "small; little",
+      "clue": "The opposite of big",
+      "example": {
+        "ja": "あのいぬはちいさいです。",
+        "en": "That dog is small."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4,
+      "vocabId": "vocab-chiisai"
+    },
+    {
+      "id": "kw-oishii",
+      "word": "おいしい",
+      "reading": "oishii",
+      "kanji": "美味しい",
+      "meaning": "delicious",
+      "clue": "What you say when food tastes great",
+      "example": {
+        "ja": "このすしはおいしいです。",
+        "en": "This sushi is delicious."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives",
+        "food"
+      ],
+      "length": 4,
+      "vocabId": "vocab-oishii"
+    },
+    {
+      "id": "kw-nigiyaka",
+      "word": "にぎやか",
+      "reading": "nigiyaka",
+      "kanji": "賑やか",
+      "meaning": "lively; bustling",
+      "clue": "How a crowded festival street feels",
+      "example": {
+        "ja": "このまちはにぎやかです。",
+        "en": "This town is lively."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives",
+        "places"
+      ],
+      "length": 4,
+      "vocabId": "vocab-nigiyaka"
+    },
+    {
+      "id": "kw-enpitsu",
+      "word": "えんぴつ",
+      "reading": "enpitsu",
+      "kanji": "鉛筆",
+      "meaning": "pencil",
+      "clue": "A writing tool you sharpen and can erase",
+      "example": {
+        "ja": "えんぴつでかきます。",
+        "en": "I write with a pencil."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4,
+      "vocabId": "vocab-enpitsu"
+    },
+    {
+      "id": "kw-densha",
+      "word": "でんしゃ",
+      "reading": "densha",
+      "kanji": "電車",
+      "meaning": "train",
+      "clue": "Electric rail transport that stops at stations",
+      "example": {
+        "ja": "でんしゃにのります。",
+        "en": "I ride the train."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "transport"
+      ],
+      "length": 4,
+      "vocabId": "vocab-densha"
+    },
+    {
+      "id": "kw-shinbun",
+      "word": "しんぶん",
+      "reading": "shinbun",
+      "kanji": "新聞",
+      "meaning": "newspaper",
+      "clue": "Printed daily news you can read at breakfast",
+      "example": {
+        "ja": "ちちはしんぶんをよみます。",
+        "en": "My father reads the newspaper."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4,
+      "vocabId": "vocab-shinbun"
+    },
+    {
+      "id": "kw-gakkou",
+      "word": "がっこう",
+      "reading": "gakkou",
+      "kanji": "学校",
+      "meaning": "school",
+      "clue": "The place where students go to learn",
+      "example": {
+        "ja": "まいにちがっこうにいきます。",
+        "en": "I go to school every day."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school",
+        "places"
+      ],
+      "length": 4,
+      "vocabId": "vocab-gakkou"
+    },
+    {
+      "id": "kw-kouen",
+      "word": "こうえん",
+      "reading": "kouen",
+      "kanji": "公園",
+      "meaning": "park",
+      "clue": "A public green space with benches and trees",
+      "example": {
+        "ja": "こうえんをさんぽします。",
+        "en": "I walk in the park."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4,
+      "vocabId": "vocab-kouen"
+    },
+    {
+      "id": "kw-tabemono",
+      "word": "たべもの",
+      "reading": "tabemono",
+      "kanji": "食べ物",
+      "meaning": "food",
+      "clue": "Anything you can eat",
+      "example": {
+        "ja": "おいしいたべものがすきです。",
+        "en": "I like delicious food."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4,
+      "vocabId": "vocab-tabemono"
+    },
+    {
+      "id": "kw-kudamono",
+      "word": "くだもの",
+      "reading": "kudamono",
+      "kanji": "果物",
+      "meaning": "fruit",
+      "clue": "Apples, bananas, and oranges are all this",
+      "example": {
+        "ja": "くだものをたべます。",
+        "en": "I eat fruit."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4,
+      "vocabId": "vocab-kudamono"
+    },
+    {
+      "id": "kw-murasaki",
+      "word": "むらさき",
+      "reading": "murasaki",
+      "kanji": "紫",
+      "meaning": "purple",
+      "clue": "The colour of grapes and lavender",
+      "example": {
+        "ja": "むらさきのはなです。",
+        "en": "It is a purple flower."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 4,
+      "vocabId": "vocab-murasaki"
+    },
+    {
+      "id": "kw-nihongo",
+      "word": "にほんご",
+      "reading": "nihongo",
+      "kanji": "日本語",
+      "meaning": "Japanese language",
+      "clue": "The language you are learning right now",
+      "example": {
+        "ja": "にほんごをべんきょうします。",
+        "en": "I study Japanese."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4,
+      "vocabId": "vocab-nihongo"
+    },
+    {
+      "id": "kw-mainichi",
+      "word": "まいにち",
+      "reading": "mainichi",
+      "kanji": "毎日",
+      "meaning": "every day",
+      "clue": "Not just sometimes — all 7 days a week",
+      "example": {
+        "ja": "まいにちべんきょうします。",
+        "en": "I study every day."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4,
+      "vocabId": "vocab-mainichi"
+    },
+    {
+      "id": "kw-takusan",
+      "word": "たくさん",
+      "reading": "takusan",
+      "kanji": "",
+      "meaning": "a lot; many",
+      "clue": "The opposite of \"a little\"",
+      "example": {
+        "ja": "ともだちがたくさんいます。",
+        "en": "I have many friends."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4,
+      "vocabId": "vocab-takusan"
+    },
+    {
+      "id": "kw-ongaku",
+      "word": "おんがく",
+      "reading": "ongaku",
+      "kanji": "音楽",
+      "meaning": "music",
+      "clue": "What you listen to with headphones",
+      "example": {
+        "ja": "おんがくをききます。",
+        "en": "I listen to music."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ginkou",
+      "word": "ぎんこう",
+      "reading": "ginkou",
+      "kanji": "銀行",
+      "meaning": "bank",
+      "clue": "Where you keep money and open an account",
+      "example": {
+        "ja": "ぎんこうでおかねをおろします。",
+        "en": "I withdraw money at the bank."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kuukou",
+      "word": "くうこう",
+      "reading": "kuukou",
+      "kanji": "空港",
+      "meaning": "airport",
+      "clue": "Where planes take off and land",
+      "example": {
+        "ja": "くうこうまでいきます。",
+        "en": "I go to the airport."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places",
+        "transport"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hikouki",
+      "word": "ひこうき",
+      "reading": "hikouki",
+      "kanji": "飛行機",
+      "meaning": "airplane",
+      "clue": "The vehicle that flies you across the ocean",
+      "example": {
+        "ja": "ひこうきでにほんにいきます。",
+        "en": "I go to Japan by plane."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "transport"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-chikatetsu",
+      "word": "ちかてつ",
+      "reading": "chikatetsu",
+      "kanji": "地下鉄",
+      "meaning": "subway",
+      "clue": "A train that runs underground",
+      "example": {
+        "ja": "ちかてつでかいしゃにいきます。",
+        "en": "I go to work by subway."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "transport"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-koucha",
+      "word": "こうちゃ",
+      "reading": "koucha",
+      "kanji": "紅茶",
+      "meaning": "black tea",
+      "clue": "The English-style tea, often served with milk",
+      "example": {
+        "ja": "こうちゃをのみます。",
+        "en": "I drink black tea."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-onigiri",
+      "word": "おにぎり",
+      "reading": "onigiri",
+      "kanji": "",
+      "meaning": "rice ball",
+      "clue": "A hand-shaped snack, often wrapped in seaweed",
+      "example": {
+        "ja": "おにぎりをふたつください。",
+        "en": "Two rice balls, please."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yakitori",
+      "word": "やきとり",
+      "reading": "yakitori",
+      "kanji": "焼き鳥",
+      "meaning": "grilled chicken skewers",
+      "clue": "Bite-size pieces of chicken grilled on a stick",
+      "example": {
+        "ja": "やきとりがだいすきです。",
+        "en": "I love grilled chicken skewers."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-nomimono",
+      "word": "のみもの",
+      "reading": "nomimono",
+      "kanji": "飲み物",
+      "meaning": "drink; beverage",
+      "clue": "Water, juice, or tea — anything you sip",
+      "example": {
+        "ja": "のみものはなにがいいですか。",
+        "en": "What would you like to drink?"
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kaimono",
+      "word": "かいもの",
+      "reading": "kaimono",
+      "kanji": "買い物",
+      "meaning": "shopping",
+      "clue": "Going to the store to buy things",
+      "example": {
+        "ja": "きょうはかいものにいきます。",
+        "en": "Today I am going shopping."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kaisha",
+      "word": "かいしゃ",
+      "reading": "kaisha",
+      "kanji": "会社",
+      "meaning": "company; office",
+      "clue": "The business where an employee works",
+      "example": {
+        "ja": "かいしゃまでバスでいきます。",
+        "en": "I go to the office by bus."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mondai",
+      "word": "もんだい",
+      "reading": "mondai",
+      "kanji": "問題",
+      "meaning": "problem; question",
+      "clue": "A quiz or homework has many of these to solve",
+      "example": {
+        "ja": "このもんだいはむずかしいです。",
+        "en": "This problem is difficult."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shitsumon",
+      "word": "しつもん",
+      "reading": "shitsumon",
+      "kanji": "質問",
+      "meaning": "question",
+      "clue": "What you raise your hand to ask",
+      "example": {
+        "ja": "しつもんがあります。",
+        "en": "I have a question."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-daigaku",
+      "word": "だいがく",
+      "reading": "daigaku",
+      "kanji": "大学",
+      "meaning": "university",
+      "clue": "Where students go after high school",
+      "example": {
+        "ja": "あにはだいがくにいきます。",
+        "en": "My older brother goes to university."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school",
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-koukou",
+      "word": "こうこう",
+      "reading": "koukou",
+      "kanji": "高校",
+      "meaning": "high school",
+      "clue": "The three school years before university",
+      "example": {
+        "ja": "こうこうでえいごをならいました。",
+        "en": "I learned English in high school."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-otouto",
+      "word": "おとうと",
+      "reading": "otouto",
+      "kanji": "弟",
+      "meaning": "younger brother",
+      "clue": "A male sibling born after you",
+      "example": {
+        "ja": "おとうとはじゅうさいです。",
+        "en": "My younger brother is ten."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-imouto",
+      "word": "いもうと",
+      "reading": "imouto",
+      "kanji": "妹",
+      "meaning": "younger sister",
+      "clue": "A female sibling born after you",
+      "example": {
+        "ja": "いもうとがひとりいます。",
+        "en": "I have one younger sister."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-okusan",
+      "word": "おくさん",
+      "reading": "okusan",
+      "kanji": "奥さん",
+      "meaning": "(someone's) wife",
+      "clue": "A polite word for another person's spouse (female)",
+      "example": {
+        "ja": "たなかさんのおくさんはやさしいです。",
+        "en": "Mr. Tanaka's wife is kind."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-koibito",
+      "word": "こいびと",
+      "reading": "koibito",
+      "kanji": "恋人",
+      "meaning": "boyfriend; girlfriend; sweetheart",
+      "clue": "The person you are dating",
+      "example": {
+        "ja": "こいびとといっしょにえいがをみます。",
+        "en": "I watch a movie with my sweetheart."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-keikan",
+      "word": "けいかん",
+      "reading": "keikan",
+      "kanji": "警官",
+      "meaning": "police officer",
+      "clue": "The person in uniform who directs traffic",
+      "example": {
+        "ja": "けいかんにみちをききました。",
+        "en": "I asked a police officer for directions."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kangoshi",
+      "word": "かんごし",
+      "reading": "kangoshi",
+      "kanji": "看護師",
+      "meaning": "nurse",
+      "clue": "The medical worker who helps doctors and patients",
+      "example": {
+        "ja": "あねはかんごしです。",
+        "en": "My older sister is a nurse."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tenin",
+      "word": "てんいん",
+      "reading": "ten'in",
+      "kanji": "店員",
+      "meaning": "shop clerk",
+      "clue": "The person who helps you at a store counter",
+      "example": {
+        "ja": "てんいんにききました。",
+        "en": "I asked the shop clerk."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kaminoke",
+      "word": "かみのけ",
+      "reading": "kaminoke",
+      "kanji": "髪の毛",
+      "meaning": "hair (on the head)",
+      "clue": "What a barber cuts",
+      "example": {
+        "ja": "かみのけをきりました。",
+        "en": "I got my hair cut."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "body"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-byouki",
+      "word": "びょうき",
+      "reading": "byouki",
+      "kanji": "病気",
+      "meaning": "illness; sick",
+      "clue": "The reason you visit a doctor",
+      "example": {
+        "ja": "びょうきでがっこうをやすみました。",
+        "en": "I missed school because I was sick."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "body"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-asatte",
+      "word": "あさって",
+      "reading": "asatte",
+      "kanji": "",
+      "meaning": "the day after tomorrow",
+      "clue": "Two days from today",
+      "example": {
+        "ja": "あさってはやすみです。",
+        "en": "The day after tomorrow is a holiday."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ototoi",
+      "word": "おととい",
+      "reading": "ototoi",
+      "kanji": "",
+      "meaning": "the day before yesterday",
+      "clue": "Two days ago",
+      "example": {
+        "ja": "おとといはあめでした。",
+        "en": "It rained two days ago."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kongetsu",
+      "word": "こんげつ",
+      "reading": "kongetsu",
+      "kanji": "今月",
+      "meaning": "this month",
+      "clue": "The month we are in now",
+      "example": {
+        "ja": "こんげつはいそがしいです。",
+        "en": "I am busy this month."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-raigetsu",
+      "word": "らいげつ",
+      "reading": "raigetsu",
+      "kanji": "来月",
+      "meaning": "next month",
+      "clue": "The month after this one",
+      "example": {
+        "ja": "らいげつにほんへいきます。",
+        "en": "I go to Japan next month."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-sengetsu",
+      "word": "せんげつ",
+      "reading": "sengetsu",
+      "kanji": "先月",
+      "meaning": "last month",
+      "clue": "The month before this one",
+      "example": {
+        "ja": "せんげつはさむかったです。",
+        "en": "Last month was cold."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-rainen",
+      "word": "らいねん",
+      "reading": "rainen",
+      "kanji": "来年",
+      "meaning": "next year",
+      "clue": "Twelve months from now",
+      "example": {
+        "ja": "らいねんだいがくにはいります。",
+        "en": "I enter university next year."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kyonen",
+      "word": "きょねん",
+      "reading": "kyonen",
+      "kanji": "去年",
+      "meaning": "last year",
+      "clue": "Twelve months ago",
+      "example": {
+        "ja": "きょねんのなつはあつかったです。",
+        "en": "Last summer was hot."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-maiasa",
+      "word": "まいあさ",
+      "reading": "maiasa",
+      "kanji": "毎朝",
+      "meaning": "every morning",
+      "clue": "At the start of each and every day",
+      "example": {
+        "ja": "まいあさコーヒーをのみます。",
+        "en": "I drink coffee every morning."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-maiban",
+      "word": "まいばん",
+      "reading": "maiban",
+      "kanji": "毎晩",
+      "meaning": "every night",
+      "clue": "At the end of each and every day",
+      "example": {
+        "ja": "まいばんほんをよみます。",
+        "en": "I read a book every night."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yuugata",
+      "word": "ゆうがた",
+      "reading": "yuugata",
+      "kanji": "夕方",
+      "meaning": "evening; dusk",
+      "clue": "When the sun is setting, before night",
+      "example": {
+        "ja": "ゆうがたにかえります。",
+        "en": "I go home in the evening."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kayoubi",
+      "word": "かようび",
+      "reading": "kayoubi",
+      "kanji": "火曜日",
+      "meaning": "Tuesday",
+      "clue": "The weekday named after fire",
+      "example": {
+        "ja": "かようびにテストがあります。",
+        "en": "There is a test on Tuesday."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-doyoubi",
+      "word": "どようび",
+      "reading": "doyoubi",
+      "kanji": "土曜日",
+      "meaning": "Saturday",
+      "clue": "The weekday named after earth; start of the weekend",
+      "example": {
+        "ja": "どようびはやすみです。",
+        "en": "Saturday is a day off."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ryokou",
+      "word": "りょこう",
+      "reading": "ryokou",
+      "kanji": "旅行",
+      "meaning": "travel; trip",
+      "clue": "Packing a suitcase and going somewhere far",
+      "example": {
+        "ja": "なつにりょこうします。",
+        "en": "I travel in the summer."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-undou",
+      "word": "うんどう",
+      "reading": "undou",
+      "kanji": "運動",
+      "meaning": "exercise; sports",
+      "clue": "Running or lifting weights to stay fit",
+      "example": {
+        "ja": "まいにちうんどうします。",
+        "en": "I exercise every day."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "body"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shashin",
+      "word": "しゃしん",
+      "reading": "shashin",
+      "kanji": "写真",
+      "meaning": "photograph",
+      "clue": "What a camera takes",
+      "example": {
+        "ja": "しゃしんをとります。",
+        "en": "I take a photo."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-suzushii",
+      "word": "すずしい",
+      "reading": "suzushii",
+      "kanji": "涼しい",
+      "meaning": "cool (weather)",
+      "clue": "Pleasantly not hot, like an autumn breeze",
+      "example": {
+        "ja": "あきはすずしいです。",
+        "en": "Autumn is cool."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives",
+        "nature"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kiiroi",
+      "word": "きいろい",
+      "reading": "kiiroi",
+      "kanji": "黄色い",
+      "meaning": "yellow",
+      "clue": "The colour of bananas and lemons (adjective form)",
+      "example": {
+        "ja": "きいろいはながさきました。",
+        "en": "A yellow flower bloomed."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-chairo",
+      "word": "ちゃいろ",
+      "reading": "chairo",
+      "kanji": "茶色",
+      "meaning": "brown",
+      "clue": "The colour of tea, wood, and chocolate",
+      "example": {
+        "ja": "ちゃいろのかばんです。",
+        "en": "It is a brown bag."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mizuiro",
+      "word": "みずいろ",
+      "reading": "mizuiro",
+      "kanji": "水色",
+      "meaning": "light blue",
+      "clue": "The pale colour named after water",
+      "example": {
+        "ja": "みずいろのそらがきれいです。",
+        "en": "The light-blue sky is beautiful."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-genkan",
+      "word": "げんかん",
+      "reading": "genkan",
+      "kanji": "玄関",
+      "meaning": "entryway",
+      "clue": "Where you take off your shoes in a Japanese home",
+      "example": {
+        "ja": "げんかんでくつをぬぎます。",
+        "en": "I take off my shoes at the entryway."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hondana",
+      "word": "ほんだな",
+      "reading": "hondana",
+      "kanji": "本棚",
+      "meaning": "bookshelf",
+      "clue": "Furniture that holds rows of reading material",
+      "example": {
+        "ja": "ほんだなにほんがたくさんあります。",
+        "en": "There are many books on the bookshelf."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kutsushita",
+      "word": "くつした",
+      "reading": "kutsushita",
+      "kanji": "靴下",
+      "meaning": "socks",
+      "clue": "What you wear on your feet under shoes",
+      "example": {
+        "ja": "あたらしいくつしたをかいました。",
+        "en": "I bought new socks."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-youfuku",
+      "word": "ようふく",
+      "reading": "youfuku",
+      "kanji": "洋服",
+      "meaning": "clothes (Western-style)",
+      "clue": "Shirts, pants, and dresses — not a kimono",
+      "example": {
+        "ja": "ようふくをかいにいきます。",
+        "en": "I am going to buy clothes."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shingou",
+      "word": "しんごう",
+      "reading": "shingou",
+      "kanji": "信号",
+      "meaning": "traffic light",
+      "clue": "Red means stop, green means go",
+      "example": {
+        "ja": "しんごうがあかです。",
+        "en": "The traffic light is red."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "transport"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-gaikoku",
+      "word": "がいこく",
+      "reading": "gaikoku",
+      "kanji": "外国",
+      "meaning": "foreign country",
+      "clue": "Any nation other than your own",
+      "example": {
+        "ja": "がいこくにすみたいです。",
+        "en": "I want to live abroad."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-sakanaya",
+      "word": "さかなや",
+      "reading": "sakanaya",
+      "kanji": "魚屋",
+      "meaning": "fish shop",
+      "clue": "The store that sells fresh seafood",
+      "example": {
+        "ja": "さかなやでさかなをかいます。",
+        "en": "I buy fish at the fish shop."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places",
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kusuriya",
+      "word": "くすりや",
+      "reading": "kusuriya",
+      "kanji": "薬屋",
+      "meaning": "pharmacy",
+      "clue": "The store that sells medicine",
+      "example": {
+        "ja": "くすりやはえきのちかくです。",
+        "en": "The pharmacy is near the station."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hiragana",
+      "word": "ひらがな",
+      "reading": "hiragana",
+      "kanji": "平仮名",
+      "meaning": "hiragana",
+      "clue": "The rounded Japanese script this game is written in",
+      "example": {
+        "ja": "ひらがなをよむことができます。",
+        "en": "I can read hiragana."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-katakana",
+      "word": "かたかな",
+      "reading": "katakana",
+      "kanji": "片仮名",
+      "meaning": "katakana",
+      "clue": "The angular Japanese script used for loanwords",
+      "example": {
+        "ja": "かたかなでなまえをかきます。",
+        "en": "I write my name in katakana."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hataraku",
+      "word": "はたらく",
+      "reading": "hataraku",
+      "kanji": "働く",
+      "meaning": "to work",
+      "clue": "What you do at a job to earn money",
+      "example": {
+        "ja": "ちちはぎんこうではたらきます。",
+        "en": "My father works at a bank."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-oshieru",
+      "word": "おしえる",
+      "reading": "oshieru",
+      "kanji": "教える",
+      "meaning": "to teach; to tell",
+      "clue": "What a teacher does with a lesson",
+      "example": {
+        "ja": "にほんごをおしえます。",
+        "en": "I teach Japanese."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-oboeru",
+      "word": "おぼえる",
+      "reading": "oboeru",
+      "kanji": "覚える",
+      "meaning": "to memorize; to remember",
+      "clue": "To fix new vocabulary in your mind",
+      "example": {
+        "ja": "ことばをおぼえます。",
+        "en": "I memorize words."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-wasureru",
+      "word": "わすれる",
+      "reading": "wasureru",
+      "kanji": "忘れる",
+      "meaning": "to forget",
+      "clue": "The opposite of remembering",
+      "example": {
+        "ja": "かさをわすれました。",
+        "en": "I forgot my umbrella."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tsukareru",
+      "word": "つかれる",
+      "reading": "tsukareru",
+      "kanji": "疲れる",
+      "meaning": "to get tired",
+      "clue": "How you feel after a long day",
+      "example": {
+        "ja": "きょうはとてもつかれました。",
+        "en": "I am very tired today."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kotaeru",
+      "word": "こたえる",
+      "reading": "kotaeru",
+      "kanji": "答える",
+      "meaning": "to answer",
+      "clue": "To respond to a question",
+      "example": {
+        "ja": "しつもんにこたえます。",
+        "en": "I answer the question."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hajimeru",
+      "word": "はじめる",
+      "reading": "hajimeru",
+      "kanji": "始める",
+      "meaning": "to begin; to start",
+      "clue": "To take the first step of something",
+      "example": {
+        "ja": "じゅぎょうをはじめます。",
+        "en": "I start the class."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-dekakeru",
+      "word": "でかける",
+      "reading": "dekakeru",
+      "kanji": "出かける",
+      "meaning": "to go out",
+      "clue": "To leave the house for somewhere",
+      "example": {
+        "ja": "ともだちとでかけます。",
+        "en": "I go out with a friend."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tsutaeru",
+      "word": "つたえる",
+      "reading": "tsutaeru",
+      "kanji": "伝える",
+      "meaning": "to convey; to pass on",
+      "clue": "To deliver a message to someone",
+      "example": {
+        "ja": "せんせいにつたえてください。",
+        "en": "Please tell the teacher."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shiraberu",
+      "word": "しらべる",
+      "reading": "shiraberu",
+      "kanji": "調べる",
+      "meaning": "to look up; to investigate",
+      "clue": "What you do with a dictionary or search engine",
+      "example": {
+        "ja": "ことばをしらべます。",
+        "en": "I look up a word."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tetsudau",
+      "word": "てつだう",
+      "reading": "tetsudau",
+      "kanji": "手伝う",
+      "meaning": "to help",
+      "clue": "To lend a hand with a task",
+      "example": {
+        "ja": "ははをてつだいます。",
+        "en": "I help my mother."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-umareru",
+      "word": "うまれる",
+      "reading": "umareru",
+      "kanji": "生まれる",
+      "meaning": "to be born",
+      "clue": "What happens on your birthday, year zero",
+      "example": {
+        "ja": "にほんでうまれました。",
+        "en": "I was born in Japan."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-atsumaru",
+      "word": "あつまる",
+      "reading": "atsumaru",
+      "kanji": "集まる",
+      "meaning": "to gather (together)",
+      "clue": "What people do before a meeting starts",
+      "example": {
+        "ja": "えきにあつまります。",
+        "en": "We gather at the station."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-atsumeru",
+      "word": "あつめる",
+      "reading": "atsumeru",
+      "kanji": "集める",
+      "meaning": "to collect",
+      "clue": "What a stamp enthusiast does",
+      "example": {
+        "ja": "きってをあつめます。",
+        "en": "I collect stamps."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-maniau",
+      "word": "まにあう",
+      "reading": "maniau",
+      "kanji": "間に合う",
+      "meaning": "to be in time",
+      "clue": "To arrive before the train leaves",
+      "example": {
+        "ja": "でんしゃにまにあいました。",
+        "en": "I made it in time for the train."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-okureru",
+      "word": "おくれる",
+      "reading": "okureru",
+      "kanji": "遅れる",
+      "meaning": "to be late",
+      "clue": "To arrive after the appointed time",
+      "example": {
+        "ja": "かいぎにおくれました。",
+        "en": "I was late for the meeting."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mitsukeru",
+      "word": "みつける",
+      "reading": "mitsukeru",
+      "kanji": "見つける",
+      "meaning": "to find",
+      "clue": "What you do after searching for lost keys",
+      "example": {
+        "ja": "さいふをみつけました。",
+        "en": "I found my wallet."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yorokobu",
+      "word": "よろこぶ",
+      "reading": "yorokobu",
+      "kanji": "喜ぶ",
+      "meaning": "to be glad; to rejoice",
+      "clue": "To feel delighted about good news",
+      "example": {
+        "ja": "はははとてもよろこびました。",
+        "en": "My mother was very glad."
+      },
+      "pos": "verb",
+      "jlpt": "N4",
+      "tags": [
+        "verbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tsumetai",
+      "word": "つめたい",
+      "reading": "tsumetai",
+      "kanji": "冷たい",
+      "meaning": "cold (to the touch)",
+      "clue": "How ice or a cold drink feels",
+      "example": {
+        "ja": "つめたいみずをください。",
+        "en": "Cold water, please."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-abunai",
+      "word": "あぶない",
+      "reading": "abunai",
+      "kanji": "危ない",
+      "meaning": "dangerous",
+      "clue": "Watch out! Not safe",
+      "example": {
+        "ja": "あぶないですよ。",
+        "en": "It is dangerous, you know."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ureshii",
+      "word": "うれしい",
+      "reading": "ureshii",
+      "kanji": "嬉しい",
+      "meaning": "happy; glad",
+      "clue": "How you feel when you get good news",
+      "example": {
+        "ja": "あえてうれしいです。",
+        "en": "I am glad to meet you."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kanashii",
+      "word": "かなしい",
+      "reading": "kanashii",
+      "kanji": "悲しい",
+      "meaning": "sad",
+      "clue": "How you feel at a sad movie",
+      "example": {
+        "ja": "かなしいえいがでした。",
+        "en": "It was a sad movie."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-sabishii",
+      "word": "さびしい",
+      "reading": "sabishii",
+      "kanji": "寂しい",
+      "meaning": "lonely",
+      "clue": "How you feel when everyone has gone home",
+      "example": {
+        "ja": "ひとりでさびしいです。",
+        "en": "I am lonely by myself."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tanoshii",
+      "word": "たのしい",
+      "reading": "tanoshii",
+      "kanji": "楽しい",
+      "meaning": "fun; enjoyable",
+      "clue": "How a good party feels",
+      "example": {
+        "ja": "パーティーはたのしかったです。",
+        "en": "The party was fun."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yasashii",
+      "word": "やさしい",
+      "reading": "yasashii",
+      "kanji": "優しい",
+      "meaning": "kind; gentle",
+      "clue": "Describes someone who treats others warmly",
+      "example": {
+        "ja": "せんせいはやさしいです。",
+        "en": "The teacher is kind."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kibishii",
+      "word": "きびしい",
+      "reading": "kibishii",
+      "kanji": "厳しい",
+      "meaning": "strict",
+      "clue": "Describes a teacher with lots of rules",
+      "example": {
+        "ja": "ちちはきびしいです。",
+        "en": "My father is strict."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-akarui",
+      "word": "あかるい",
+      "reading": "akarui",
+      "kanji": "明るい",
+      "meaning": "bright; cheerful",
+      "clue": "Full of light, or a sunny personality",
+      "example": {
+        "ja": "このへやはあかるいです。",
+        "en": "This room is bright."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mijikai",
+      "word": "みじかい",
+      "reading": "mijikai",
+      "kanji": "短い",
+      "meaning": "short (length)",
+      "clue": "The opposite of long",
+      "example": {
+        "ja": "かみをみじかくきりました。",
+        "en": "I cut my hair short."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-sukunai",
+      "word": "すくない",
+      "reading": "sukunai",
+      "kanji": "少ない",
+      "meaning": "few; little",
+      "clue": "The opposite of many",
+      "example": {
+        "ja": "ひとがすくないです。",
+        "en": "There are few people."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kitanai",
+      "word": "きたない",
+      "reading": "kitanai",
+      "kanji": "汚い",
+      "meaning": "dirty",
+      "clue": "The opposite of clean",
+      "example": {
+        "ja": "てがきたないです。",
+        "en": "My hands are dirty."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-urusai",
+      "word": "うるさい",
+      "reading": "urusai",
+      "kanji": "",
+      "meaning": "noisy; loud",
+      "clue": "Describes a place where you cannot hear yourself think",
+      "example": {
+        "ja": "となりのへやがうるさいです。",
+        "en": "The next room is noisy."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yuumei",
+      "word": "ゆうめい",
+      "reading": "yuumei",
+      "kanji": "有名",
+      "meaning": "famous",
+      "clue": "Describes a place or person everyone knows",
+      "example": {
+        "ja": "ゆうめいなおてらです。",
+        "en": "It is a famous temple."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shinsetsu",
+      "word": "しんせつ",
+      "reading": "shinsetsu",
+      "kanji": "親切",
+      "meaning": "kind; helpful",
+      "clue": "Describes someone who goes out of their way to help",
+      "example": {
+        "ja": "しんせつなひとです。",
+        "en": "They are a kind person."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-taisetsu",
+      "word": "たいせつ",
+      "reading": "taisetsu",
+      "kanji": "大切",
+      "meaning": "important; precious",
+      "clue": "Something you treasure",
+      "example": {
+        "ja": "かぞくはたいせつです。",
+        "en": "Family is precious."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-daisuki",
+      "word": "だいすき",
+      "reading": "daisuki",
+      "kanji": "大好き",
+      "meaning": "love; really like",
+      "clue": "Stronger than just liking something",
+      "example": {
+        "ja": "ねこがだいすきです。",
+        "en": "I love cats."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-jouzu",
+      "word": "じょうず",
+      "reading": "jouzu",
+      "kanji": "上手",
+      "meaning": "skillful; good at",
+      "clue": "Describes someone who plays piano well",
+      "example": {
+        "ja": "かのじょはうたがじょうずです。",
+        "en": "She is good at singing."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-teinei",
+      "word": "ていねい",
+      "reading": "teinei",
+      "kanji": "丁寧",
+      "meaning": "polite; careful",
+      "clue": "Describes speech with lots of ます and です",
+      "example": {
+        "ja": "ていねいにはなします。",
+        "en": "I speak politely."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-anzen",
+      "word": "あんぜん",
+      "reading": "anzen",
+      "kanji": "安全",
+      "meaning": "safe",
+      "clue": "The opposite of dangerous",
+      "example": {
+        "ja": "このみちはあんぜんです。",
+        "en": "This road is safe."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kenkou",
+      "word": "けんこう",
+      "reading": "kenkou",
+      "kanji": "健康",
+      "meaning": "health; healthy",
+      "clue": "What exercise and vegetables are good for",
+      "example": {
+        "ja": "けんこうがいちばんです。",
+        "en": "Health comes first."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "body"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kantan",
+      "word": "かんたん",
+      "reading": "kantan",
+      "kanji": "簡単",
+      "meaning": "easy; simple",
+      "clue": "The opposite of difficult",
+      "example": {
+        "ja": "このもんだいはかんたんです。",
+        "en": "This problem is easy."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-taihen",
+      "word": "たいへん",
+      "reading": "taihen",
+      "kanji": "大変",
+      "meaning": "tough; hard; terrible",
+      "clue": "What you say about a really rough day",
+      "example": {
+        "ja": "しごとがたいへんです。",
+        "en": "Work is tough."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tokubetsu",
+      "word": "とくべつ",
+      "reading": "tokubetsu",
+      "kanji": "特別",
+      "meaning": "special",
+      "clue": "Not ordinary — set apart from the rest",
+      "example": {
+        "ja": "きょうはとくべつなひです。",
+        "en": "Today is a special day."
+      },
+      "pos": "adjective",
+      "jlpt": "N4",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-issho",
+      "word": "いっしょ",
+      "reading": "issho",
+      "kanji": "一緒",
+      "meaning": "together",
+      "clue": "Not alone — with someone else",
+      "example": {
+        "ja": "いっしょにいきましょう。",
+        "en": "Let's go together."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-tokidoki",
+      "word": "ときどき",
+      "reading": "tokidoki",
+      "kanji": "時々",
+      "meaning": "sometimes",
+      "clue": "Not always, not never",
+      "example": {
+        "ja": "ときどきえいがをみます。",
+        "en": "I sometimes watch movies."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-zenzen",
+      "word": "ぜんぜん",
+      "reading": "zenzen",
+      "kanji": "全然",
+      "meaning": "not at all",
+      "clue": "Used with a negative verb to mean \"zero\"",
+      "example": {
+        "ja": "ぜんぜんわかりません。",
+        "en": "I do not understand at all."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yukkuri",
+      "word": "ゆっくり",
+      "reading": "yukkuri",
+      "kanji": "",
+      "meaning": "slowly; leisurely",
+      "clue": "Please speak this way so I can follow",
+      "example": {
+        "ja": "ゆっくりはなしてください。",
+        "en": "Please speak slowly."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-dandan",
+      "word": "だんだん",
+      "reading": "dandan",
+      "kanji": "段々",
+      "meaning": "gradually",
+      "clue": "Little by little, step by step",
+      "example": {
+        "ja": "だんだんあたたかくなります。",
+        "en": "It gradually gets warmer."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mochiron",
+      "word": "もちろん",
+      "reading": "mochiron",
+      "kanji": "",
+      "meaning": "of course",
+      "clue": "Naturally! Without a doubt",
+      "example": {
+        "ja": "もちろんいきます。",
+        "en": "Of course I will go."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hajimete",
+      "word": "はじめて",
+      "reading": "hajimete",
+      "kanji": "初めて",
+      "meaning": "for the first time",
+      "clue": "Something you have never done before",
+      "example": {
+        "ja": "はじめてすしをたべました。",
+        "en": "I ate sushi for the first time."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hontou",
+      "word": "ほんとう",
+      "reading": "hontou",
+      "kanji": "本当",
+      "meaning": "truth; really",
+      "clue": "The opposite of a lie",
+      "example": {
+        "ja": "ほんとうですか。",
+        "en": "Really?"
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-iroiro",
+      "word": "いろいろ",
+      "reading": "iroiro",
+      "kanji": "色々",
+      "meaning": "various",
+      "clue": "Many different kinds",
+      "example": {
+        "ja": "いろいろなくにへいきました。",
+        "en": "I went to various countries."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-daitai",
+      "word": "だいたい",
+      "reading": "daitai",
+      "kanji": "大体",
+      "meaning": "roughly; mostly",
+      "clue": "About, more or less",
+      "example": {
+        "ja": "だいたいわかりました。",
+        "en": "I mostly understood."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-massugu",
+      "word": "まっすぐ",
+      "reading": "massugu",
+      "kanji": "",
+      "meaning": "straight ahead",
+      "clue": "Do not turn left or right",
+      "example": {
+        "ja": "まっすぐいってください。",
+        "en": "Please go straight."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs",
+        "transport"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-mousugu",
+      "word": "もうすぐ",
+      "reading": "mousugu",
+      "kanji": "",
+      "meaning": "soon",
+      "clue": "Very shortly, any moment now",
+      "example": {
+        "ja": "もうすぐはるです。",
+        "en": "It will be spring soon."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs",
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-chotto",
+      "word": "ちょっと",
+      "reading": "chotto",
+      "kanji": "",
+      "meaning": "a little; a moment",
+      "clue": "A tiny bit; also \"excuse me for a sec\"",
+      "example": {
+        "ja": "ちょっとまってください。",
+        "en": "Please wait a moment."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shibaraku",
+      "word": "しばらく",
+      "reading": "shibaraku",
+      "kanji": "",
+      "meaning": "for a while",
+      "clue": "Not a moment — a bit longer than that",
+      "example": {
+        "ja": "しばらくやすみます。",
+        "en": "I will rest for a while."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs",
+        "time"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yappari",
+      "word": "やっぱり",
+      "reading": "yappari",
+      "kanji": "",
+      "meaning": "as expected; after all",
+      "clue": "Just as I thought!",
+      "example": {
+        "ja": "やっぱりあめがふりました。",
+        "en": "It rained, as expected."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-nakanaka",
+      "word": "なかなか",
+      "reading": "nakanaka",
+      "kanji": "",
+      "meaning": "quite; not easily",
+      "clue": "Considerably, or (with negative) not readily",
+      "example": {
+        "ja": "なかなかおいしいです。",
+        "en": "It is quite delicious."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hotondo",
+      "word": "ほとんど",
+      "reading": "hotondo",
+      "kanji": "",
+      "meaning": "almost; nearly all",
+      "clue": "Not quite everything, but close",
+      "example": {
+        "ja": "ほとんどのひとがきました。",
+        "en": "Almost everyone came."
+      },
+      "pos": "adverb",
+      "jlpt": "N4",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-omiyage",
+      "word": "おみやげ",
+      "reading": "omiyage",
+      "kanji": "お土産",
+      "meaning": "souvenir",
+      "clue": "A gift you bring back from a trip",
+      "example": {
+        "ja": "おみやげをかいました。",
+        "en": "I bought a souvenir."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-omatsuri",
+      "word": "おまつり",
+      "reading": "omatsuri",
+      "kanji": "お祭り",
+      "meaning": "festival",
+      "clue": "A celebration with food stalls and fireworks",
+      "example": {
+        "ja": "なつにおまつりがあります。",
+        "en": "There is a festival in summer."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-jinja",
+      "word": "じんじゃ",
+      "reading": "jinja",
+      "kanji": "神社",
+      "meaning": "Shinto shrine",
+      "clue": "A sacred place with a red torii gate",
+      "example": {
+        "ja": "じんじゃでおまいりします。",
+        "en": "I pray at the shrine."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-renraku",
+      "word": "れんらく",
+      "reading": "renraku",
+      "kanji": "連絡",
+      "meaning": "contact; getting in touch",
+      "clue": "A message or phone call to let someone know",
+      "example": {
+        "ja": "あとでれんらくします。",
+        "en": "I will contact you later."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yakusoku",
+      "word": "やくそく",
+      "reading": "yakusoku",
+      "kanji": "約束",
+      "meaning": "promise; appointment",
+      "clue": "Something you agree to do and must keep",
+      "example": {
+        "ja": "ともだちとやくそくがあります。",
+        "en": "I have plans with a friend."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kyoumi",
+      "word": "きょうみ",
+      "reading": "kyoumi",
+      "kanji": "興味",
+      "meaning": "interest",
+      "clue": "What you have in a hobby you want to learn",
+      "example": {
+        "ja": "にほんのれきしにきょうみがあります。",
+        "en": "I am interested in Japanese history."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-keiken",
+      "word": "けいけん",
+      "reading": "keiken",
+      "kanji": "経験",
+      "meaning": "experience",
+      "clue": "What you gain by doing things over time",
+      "example": {
+        "ja": "いいけいけんになりました。",
+        "en": "It became a good experience."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-seikatsu",
+      "word": "せいかつ",
+      "reading": "seikatsu",
+      "kanji": "生活",
+      "meaning": "daily life; living",
+      "clue": "Your everyday routine of eating, working, sleeping",
+      "example": {
+        "ja": "にほんのせいかつになれました。",
+        "en": "I got used to life in Japan."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shakai",
+      "word": "しゃかい",
+      "reading": "shakai",
+      "kanji": "社会",
+      "meaning": "society",
+      "clue": "People living together as a community",
+      "example": {
+        "ja": "しゃかいのじゅぎょうがすきです。",
+        "en": "I like social studies class."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-suugaku",
+      "word": "すうがく",
+      "reading": "suugaku",
+      "kanji": "数学",
+      "meaning": "mathematics",
+      "clue": "The school subject with numbers and equations",
+      "example": {
+        "ja": "すうがくはむずかしいです。",
+        "en": "Math is difficult."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-bijutsu",
+      "word": "びじゅつ",
+      "reading": "bijutsu",
+      "kanji": "美術",
+      "meaning": "fine art",
+      "clue": "The school subject where you paint and draw",
+      "example": {
+        "ja": "びじゅつのじかんがすきです。",
+        "en": "I like art class."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-taiiku",
+      "word": "たいいく",
+      "reading": "taiiku",
+      "kanji": "体育",
+      "meaning": "physical education",
+      "clue": "The school subject held in the gym",
+      "example": {
+        "ja": "たいいくでサッカーをしました。",
+        "en": "We played soccer in P.E."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-keizai",
+      "word": "けいざい",
+      "reading": "keizai",
+      "kanji": "経済",
+      "meaning": "economy",
+      "clue": "Money, trade, and business in a country",
+      "example": {
+        "ja": "けいざいをべんきょうしています。",
+        "en": "I am studying economics."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-keisatsu",
+      "word": "けいさつ",
+      "reading": "keisatsu",
+      "kanji": "警察",
+      "meaning": "police",
+      "clue": "Call them if there is a crime",
+      "example": {
+        "ja": "けいさつをよびました。",
+        "en": "I called the police."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-yuubin",
+      "word": "ゆうびん",
+      "reading": "yuubin",
+      "kanji": "郵便",
+      "meaning": "mail; postal service",
+      "clue": "Letters and parcels delivered to your door",
+      "example": {
+        "ja": "ゆうびんがとどきました。",
+        "en": "The mail arrived."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-taifuu",
+      "word": "たいふう",
+      "reading": "taifuu",
+      "kanji": "台風",
+      "meaning": "typhoon",
+      "clue": "A huge storm with strong wind and rain",
+      "example": {
+        "ja": "たいふうがきます。",
+        "en": "A typhoon is coming."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "nature"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-onsen",
+      "word": "おんせん",
+      "reading": "onsen",
+      "kanji": "温泉",
+      "meaning": "hot spring",
+      "clue": "A natural hot bath, popular in Japanese mountains",
+      "example": {
+        "ja": "おんせんにはいりました。",
+        "en": "I bathed in a hot spring."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ryokan",
+      "word": "りょかん",
+      "reading": "ryokan",
+      "kanji": "旅館",
+      "meaning": "Japanese inn",
+      "clue": "Traditional lodging with tatami floors",
+      "example": {
+        "ja": "りょかんにとまります。",
+        "en": "I stay at a Japanese inn."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "places"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-doubutsu",
+      "word": "どうぶつ",
+      "reading": "doubutsu",
+      "kanji": "動物",
+      "meaning": "animal",
+      "clue": "Dogs, cats, and elephants are all this",
+      "example": {
+        "ja": "どうぶつがすきです。",
+        "en": "I like animals."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "animals"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-niwatori",
+      "word": "にわとり",
+      "reading": "niwatori",
+      "kanji": "鶏",
+      "meaning": "chicken",
+      "clue": "The bird that lays eggs on a farm",
+      "example": {
+        "ja": "にわとりがたまごをうみました。",
+        "en": "The chicken laid an egg."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "animals"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-aisatsu",
+      "word": "あいさつ",
+      "reading": "aisatsu",
+      "kanji": "挨拶",
+      "meaning": "greeting",
+      "clue": "Hello, good morning, goodbye — all examples",
+      "example": {
+        "ja": "あいさつをしましょう。",
+        "en": "Let's say hello."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-sekken",
+      "word": "せっけん",
+      "reading": "sekken",
+      "kanji": "石鹸",
+      "meaning": "soap",
+      "clue": "What you wash your hands with",
+      "example": {
+        "ja": "せっけんでてをあらいます。",
+        "en": "I wash my hands with soap."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-chikyuu",
+      "word": "ちきゅう",
+      "reading": "chikyuu",
+      "kanji": "地球",
+      "meaning": "Earth (the planet)",
+      "clue": "The planet we live on",
+      "example": {
+        "ja": "ちきゅうはまるいです。",
+        "en": "The Earth is round."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "nature"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-taiyou",
+      "word": "たいよう",
+      "reading": "taiyou",
+      "kanji": "太陽",
+      "meaning": "the sun",
+      "clue": "The star that rises every morning",
+      "example": {
+        "ja": "たいようがでました。",
+        "en": "The sun came out."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "nature"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-kaminari",
+      "word": "かみなり",
+      "reading": "kaminari",
+      "kanji": "雷",
+      "meaning": "thunder; lightning",
+      "clue": "The loud crash during a storm",
+      "example": {
+        "ja": "かみなりがなっています。",
+        "en": "Thunder is rumbling."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "nature"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-shokuji",
+      "word": "しょくじ",
+      "reading": "shokuji",
+      "kanji": "食事",
+      "meaning": "meal",
+      "clue": "Breakfast, lunch, or dinner",
+      "example": {
+        "ja": "しょくじのじかんです。",
+        "en": "It is mealtime."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-chawan",
+      "word": "ちゃわん",
+      "reading": "chawan",
+      "kanji": "茶碗",
+      "meaning": "rice bowl",
+      "clue": "The small bowl you eat rice from",
+      "example": {
+        "ja": "ちゃわんにごはんをいれます。",
+        "en": "I put rice in the bowl."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food",
+        "home"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-seikai",
+      "word": "せいかい",
+      "reading": "seikai",
+      "kanji": "正解",
+      "meaning": "correct answer",
+      "clue": "What you get when you solve this puzzle",
+      "example": {
+        "ja": "せいかいです！",
+        "en": "That is correct!"
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-machigai",
+      "word": "まちがい",
+      "reading": "machigai",
+      "kanji": "間違い",
+      "meaning": "mistake",
+      "clue": "An error; the opposite of the right answer",
+      "example": {
+        "ja": "まちがいがあります。",
+        "en": "There is a mistake."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-hatsuon",
+      "word": "はつおん",
+      "reading": "hatsuon",
+      "kanji": "発音",
+      "meaning": "pronunciation",
+      "clue": "How a word sounds when you say it",
+      "example": {
+        "ja": "はつおんをれんしゅうします。",
+        "en": "I practice pronunciation."
+      },
+      "pos": "noun",
+      "jlpt": "N4",
+      "tags": [
+        "school"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-ichiman",
+      "word": "いちまん",
+      "reading": "ichiman",
+      "kanji": "一万",
+      "meaning": "ten thousand",
+      "clue": "The number 10,000",
+      "example": {
+        "ja": "いちまんえんです。",
+        "en": "It is ten thousand yen."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "misc"
+      ],
+      "length": 4
+    },
+    {
+      "id": "kw-iie",
+      "word": "いいえ",
+      "reading": "iie",
+      "kanji": "",
+      "meaning": "no",
+      "clue": "The opposite of \"yes\"",
+      "example": {
+        "ja": "いいえ、けっこうです。",
+        "en": "No thank you."
+      },
+      "pos": "interjection",
+      "jlpt": "N5",
+      "tags": [
+        "misc"
+      ],
+      "length": 3,
+      "vocabId": "vocab-iie"
+    },
+    {
+      "id": "kw-watashi",
+      "word": "わたし",
+      "reading": "watashi",
+      "kanji": "私",
+      "meaning": "I; me",
+      "clue": "The pronoun for yourself",
+      "example": {
+        "ja": "わたしはがくせいです。",
+        "en": "I am a student."
+      },
+      "pos": "pronoun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 3,
+      "vocabId": "vocab-watashi"
+    },
+    {
+      "id": "kw-anata",
+      "word": "あなた",
+      "reading": "anata",
+      "kanji": "",
+      "meaning": "you",
+      "clue": "The pronoun for the person you are talking to",
+      "example": {
+        "ja": "あなたのなまえはなんですか。",
+        "en": "What is your name?"
+      },
+      "pos": "pronoun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 3,
+      "vocabId": "vocab-anata"
+    },
+    {
+      "id": "kw-kodomo",
+      "word": "こども",
+      "reading": "kodomo",
+      "kanji": "子供",
+      "meaning": "child",
+      "clue": "A young person, not yet an adult",
+      "example": {
+        "ja": "こどもがこうえんであそびます。",
+        "en": "The child plays at the park."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kodomo"
+    },
+    {
+      "id": "kw-namae",
+      "word": "なまえ",
+      "reading": "namae",
+      "kanji": "名前",
+      "meaning": "name",
+      "clue": "What people call you",
+      "example": {
+        "ja": "おなまえはなんですか。",
+        "en": "What is your name?"
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 3,
+      "vocabId": "vocab-namae"
+    },
+    {
+      "id": "kw-kazoku",
+      "word": "かぞく",
+      "reading": "kazoku",
+      "kanji": "家族",
+      "meaning": "family",
+      "clue": "Parents, siblings, and relatives",
+      "example": {
+        "ja": "わたしのかぞくはよにんです。",
+        "en": "My family has four people."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "people"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kazoku"
+    },
+    {
+      "id": "kw-taberu",
+      "word": "たべる",
+      "reading": "taberu",
+      "kanji": "食べる",
+      "meaning": "to eat",
+      "clue": "What you do with food",
+      "example": {
+        "ja": "すしをたべます。",
+        "en": "I eat sushi."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-taberu"
+    },
+    {
+      "id": "kw-kaeru",
+      "word": "かえる",
+      "reading": "kaeru",
+      "kanji": "帰る",
+      "meaning": "to return; to go home",
+      "clue": "What you do at the end of the work day",
+      "example": {
+        "ja": "いえにかえります。",
+        "en": "I go home."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kaeru"
+    },
+    {
+      "id": "kw-hanasu",
+      "word": "はなす",
+      "reading": "hanasu",
+      "kanji": "話す",
+      "meaning": "to speak; to talk",
+      "clue": "To use your voice to communicate",
+      "example": {
+        "ja": "にほんごをはなします。",
+        "en": "I speak Japanese."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-hanasu"
+    },
+    {
+      "id": "kw-okiru",
+      "word": "おきる",
+      "reading": "okiru",
+      "kanji": "起きる",
+      "meaning": "to wake up; to get up",
+      "clue": "What you do when the alarm rings",
+      "example": {
+        "ja": "しちじにおきます。",
+        "en": "I wake up at seven."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-okiru"
+    },
+    {
+      "id": "kw-wakaru",
+      "word": "わかる",
+      "reading": "wakaru",
+      "kanji": "分かる",
+      "meaning": "to understand",
+      "clue": "To get it; to comprehend",
+      "example": {
+        "ja": "にほんごがわかります。",
+        "en": "I understand Japanese."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-wakaru"
+    },
+    {
+      "id": "kw-utau",
+      "word": "うたう",
+      "reading": "utau",
+      "kanji": "歌う",
+      "meaning": "to sing",
+      "clue": "What you do at karaoke",
+      "example": {
+        "ja": "うたをうたいます。",
+        "en": "I sing a song."
+      },
+      "pos": "verb",
+      "jlpt": "N5",
+      "tags": [
+        "verbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-utau"
+    },
+    {
+      "id": "kw-takai",
+      "word": "たかい",
+      "reading": "takai",
+      "kanji": "高い",
+      "meaning": "tall; expensive",
+      "clue": "Describes a skyscraper or a pricey watch",
+      "example": {
+        "ja": "このとけいはたかいです。",
+        "en": "This watch is expensive."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-takai"
+    },
+    {
+      "id": "kw-yasui",
+      "word": "やすい",
+      "reading": "yasui",
+      "kanji": "安い",
+      "meaning": "cheap",
+      "clue": "Describes a bargain price",
+      "example": {
+        "ja": "このみせはやすいです。",
+        "en": "This shop is cheap."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-yasui"
+    },
+    {
+      "id": "kw-furui",
+      "word": "ふるい",
+      "reading": "furui",
+      "kanji": "古い",
+      "meaning": "old (things)",
+      "clue": "Describes an antique or a worn house",
+      "example": {
+        "ja": "このいえはふるいです。",
+        "en": "This house is old."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-furui"
+    },
+    {
+      "id": "kw-warui",
+      "word": "わるい",
+      "reading": "warui",
+      "kanji": "悪い",
+      "meaning": "bad",
+      "clue": "The opposite of good",
+      "example": {
+        "ja": "てんきがわるいです。",
+        "en": "The weather is bad."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-warui"
+    },
+    {
+      "id": "kw-atsui",
+      "word": "あつい",
+      "reading": "atsui",
+      "kanji": "暑い",
+      "meaning": "hot (weather)",
+      "clue": "How summer feels",
+      "example": {
+        "ja": "きょうはあついです。",
+        "en": "Today is hot."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives",
+        "nature"
+      ],
+      "length": 3,
+      "vocabId": "vocab-atsui"
+    },
+    {
+      "id": "kw-samui",
+      "word": "さむい",
+      "reading": "samui",
+      "kanji": "寒い",
+      "meaning": "cold (weather)",
+      "clue": "How winter feels",
+      "example": {
+        "ja": "ふゆはさむいです。",
+        "en": "Winter is cold."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives",
+        "nature"
+      ],
+      "length": 3,
+      "vocabId": "vocab-samui"
+    },
+    {
+      "id": "kw-hayai",
+      "word": "はやい",
+      "reading": "hayai",
+      "kanji": "早い",
+      "meaning": "fast; early",
+      "clue": "Describes a bullet train or a 5 a.m. wake-up",
+      "example": {
+        "ja": "このでんしゃははやいです。",
+        "en": "This train is fast."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-hayai"
+    },
+    {
+      "id": "kw-omoi",
+      "word": "おもい",
+      "reading": "omoi",
+      "kanji": "重い",
+      "meaning": "heavy",
+      "clue": "Describes a bag full of books",
+      "example": {
+        "ja": "このかばんはおもいです。",
+        "en": "This bag is heavy."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-omoi"
+    },
+    {
+      "id": "kw-shizuka",
+      "word": "しずか",
+      "reading": "shizuka",
+      "kanji": "静か",
+      "meaning": "quiet",
+      "clue": "How a library should be",
+      "example": {
+        "ja": "としょかんはしずかです。",
+        "en": "The library is quiet."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-shizuka"
+    },
+    {
+      "id": "kw-kirei",
+      "word": "きれい",
+      "reading": "kirei",
+      "kanji": "",
+      "meaning": "beautiful; clean",
+      "clue": "Describes a flower, or a spotless room",
+      "example": {
+        "ja": "このはなはきれいです。",
+        "en": "This flower is beautiful."
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kirei"
+    },
+    {
+      "id": "kw-genki",
+      "word": "げんき",
+      "reading": "genki",
+      "kanji": "元気",
+      "meaning": "energetic; well",
+      "clue": "How you feel when healthy and lively",
+      "example": {
+        "ja": "げんきですか。",
+        "en": "Are you well?"
+      },
+      "pos": "adjective",
+      "jlpt": "N5",
+      "tags": [
+        "adjectives"
+      ],
+      "length": 3,
+      "vocabId": "vocab-genki"
+    },
+    {
+      "id": "kw-kaban",
+      "word": "かばん",
+      "reading": "kaban",
+      "kanji": "",
+      "meaning": "bag",
+      "clue": "What you carry books or a laptop in",
+      "example": {
+        "ja": "かばんのなかにほんがあります。",
+        "en": "There is a book in the bag."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kaban"
+    },
+    {
+      "id": "kw-tsukue",
+      "word": "つくえ",
+      "reading": "tsukue",
+      "kanji": "机",
+      "meaning": "desk",
+      "clue": "The furniture you sit at to study",
+      "example": {
+        "ja": "つくえのうえにほんがあります。",
+        "en": "There is a book on the desk."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home",
+        "school"
+      ],
+      "length": 3,
+      "vocabId": "vocab-tsukue"
+    },
+    {
+      "id": "kw-denwa",
+      "word": "でんわ",
+      "reading": "denwa",
+      "kanji": "電話",
+      "meaning": "telephone",
+      "clue": "The device you use to call someone",
+      "example": {
+        "ja": "でんわをします。",
+        "en": "I make a phone call."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 3,
+      "vocabId": "vocab-denwa"
+    },
+    {
+      "id": "kw-tokei",
+      "word": "とけい",
+      "reading": "tokei",
+      "kanji": "時計",
+      "meaning": "clock; watch",
+      "clue": "The device that tells time",
+      "example": {
+        "ja": "とけいをみます。",
+        "en": "I look at the clock."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "home"
+      ],
+      "length": 3,
+      "vocabId": "vocab-tokei"
+    },
+    {
+      "id": "kw-kuruma",
+      "word": "くるま",
+      "reading": "kuruma",
+      "kanji": "車",
+      "meaning": "car",
+      "clue": "A vehicle with four wheels you drive",
+      "example": {
+        "ja": "くるまでいきます。",
+        "en": "I go by car."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "transport"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kuruma"
+    },
+    {
+      "id": "kw-ocha",
+      "word": "おちゃ",
+      "reading": "ocha",
+      "kanji": "お茶",
+      "meaning": "tea",
+      "clue": "A hot green drink served in a small cup",
+      "example": {
+        "ja": "おちゃをのみます。",
+        "en": "I drink tea."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-ocha"
+    },
+    {
+      "id": "kw-gohan",
+      "word": "ごはん",
+      "reading": "gohan",
+      "kanji": "ご飯",
+      "meaning": "rice; meal",
+      "clue": "Cooked white grains, or a meal in general",
+      "example": {
+        "ja": "ごはんをたべます。",
+        "en": "I eat a meal."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-gohan"
+    },
+    {
+      "id": "kw-yasai",
+      "word": "やさい",
+      "reading": "yasai",
+      "kanji": "野菜",
+      "meaning": "vegetable",
+      "clue": "Carrots, cabbage, and onions are all this",
+      "example": {
+        "ja": "やさいをたべます。",
+        "en": "I eat vegetables."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-yasai"
+    },
+    {
+      "id": "kw-sakana",
+      "word": "さかな",
+      "reading": "sakana",
+      "kanji": "魚",
+      "meaning": "fish",
+      "clue": "The animal that swims and is served as sushi",
+      "example": {
+        "ja": "さかなをたべます。",
+        "en": "I eat fish."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food",
+        "animals"
+      ],
+      "length": 3,
+      "vocabId": "vocab-sakana"
+    },
+    {
+      "id": "kw-tamago",
+      "word": "たまご",
+      "reading": "tamago",
+      "kanji": "卵",
+      "meaning": "egg",
+      "clue": "What a chicken lays",
+      "example": {
+        "ja": "たまごをたべます。",
+        "en": "I eat eggs."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-tamago"
+    },
+    {
+      "id": "kw-ringo",
+      "word": "りんご",
+      "reading": "ringo",
+      "kanji": "",
+      "meaning": "apple",
+      "clue": "A round red or green fruit",
+      "example": {
+        "ja": "りんごをたべます。",
+        "en": "I eat an apple."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-ringo"
+    },
+    {
+      "id": "kw-okashi",
+      "word": "おかし",
+      "reading": "okashi",
+      "kanji": "お菓子",
+      "meaning": "sweets; snacks",
+      "clue": "Candy and cookies",
+      "example": {
+        "ja": "おかしをたべます。",
+        "en": "I eat sweets."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "food"
+      ],
+      "length": 3,
+      "vocabId": "vocab-okashi"
+    },
+    {
+      "id": "kw-kiiro",
+      "word": "きいろ",
+      "reading": "kiiro",
+      "kanji": "黄色",
+      "meaning": "yellow",
+      "clue": "The colour of bananas and lemons",
+      "example": {
+        "ja": "きいろのはなです。",
+        "en": "It is a yellow flower."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 3,
+      "vocabId": "vocab-kiiro"
+    },
+    {
+      "id": "kw-midori",
+      "word": "みどり",
+      "reading": "midori",
+      "kanji": "緑",
+      "meaning": "green",
+      "clue": "The colour of leaves and grass",
+      "example": {
+        "ja": "みどりのきです。",
+        "en": "It is a green tree."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "colors"
+      ],
+      "length": 3,
+      "vocabId": "vocab-midori"
+    },
+    {
+      "id": "kw-nihon",
+      "word": "にほん",
+      "reading": "nihon",
+      "kanji": "日本",
+      "meaning": "Japan",
+      "clue": "The island country where this language is spoken",
+      "example": {
+        "ja": "にほんにいきたいです。",
+        "en": "I want to go to Japan."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "places"
+      ],
+      "length": 3,
+      "vocabId": "vocab-nihon"
+    },
+    {
+      "id": "kw-eigo",
+      "word": "えいご",
+      "reading": "eigo",
+      "kanji": "英語",
+      "meaning": "English language",
+      "clue": "The language spoken in London and New York",
+      "example": {
+        "ja": "えいごをはなします。",
+        "en": "I speak English."
+      },
+      "pos": "noun",
+      "jlpt": "N5",
+      "tags": [
+        "school"
+      ],
+      "length": 3,
+      "vocabId": "vocab-eigo"
+    },
+    {
+      "id": "kw-totemo",
+      "word": "とても",
+      "reading": "totemo",
+      "kanji": "",
+      "meaning": "very",
+      "clue": "Extremely; really",
+      "example": {
+        "ja": "このほんはとてもおもしろいです。",
+        "en": "This book is very interesting."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-totemo"
+    },
+    {
+      "id": "kw-sukoshi",
+      "word": "すこし",
+      "reading": "sukoshi",
+      "kanji": "少し",
+      "meaning": "a little",
+      "clue": "A small amount",
+      "example": {
+        "ja": "すこしわかります。",
+        "en": "I understand a little."
+      },
+      "pos": "adverb",
+      "jlpt": "N5",
+      "tags": [
+        "adverbs"
+      ],
+      "length": 3,
+      "vocabId": "vocab-sukoshi"
+    }
+  ],
+  "schedule": [
+    "kw-gakkou",
+    "kw-tomodachi",
+    "kw-sensei",
+    "kw-ookii",
+    "kw-tabemono",
+    "kw-nihongo",
+    "kw-gakusei",
+    "kw-yakitori",
+    "kw-mondai",
+    "kw-genkan",
+    "kw-tetsudau",
+    "kw-kaminoke",
+    "kw-hikouki",
+    "kw-raigetsu",
+    "kw-enpitsu",
+    "kw-akarui",
+    "kw-asatte",
+    "kw-wasureru",
+    "kw-mizuiro",
+    "kw-urusai",
+    "kw-shashin",
+    "kw-takusan",
+    "kw-keikan",
+    "kw-iroiro",
+    "kw-kangoshi",
+    "kw-maniau",
+    "kw-atsumaru",
+    "kw-suugaku",
+    "kw-onsen",
+    "kw-hatsuon",
+    "kw-hajimete",
+    "kw-taiiku",
+    "kw-sengetsu",
+    "kw-oishii",
+    "kw-tokubetsu",
+    "kw-chairo",
+    "kw-koukou",
+    "kw-shinsetsu",
+    "kw-niwatori",
+    "kw-ichiman",
+    "kw-omatsuri",
+    "kw-kongetsu",
+    "kw-umareru",
+    "kw-taiyou",
+    "kw-sakanaya",
+    "kw-ongaku",
+    "kw-tsumetai",
+    "kw-kusuriya",
+    "kw-seikai",
+    "kw-yasashii",
+    "kw-jinja",
+    "kw-ototoi",
+    "kw-hajimeru",
+    "kw-sekken",
+    "kw-kouen",
+    "kw-otouto",
+    "kw-chotto",
+    "kw-mochiron",
+    "kw-sabishii",
+    "kw-daitai",
+    "kw-gaikoku",
+    "kw-shakai",
+    "kw-doyoubi",
+    "kw-kaimono",
+    "kw-nomimono",
+    "kw-mijikai",
+    "kw-taisetsu",
+    "kw-doubutsu",
+    "kw-kantan",
+    "kw-suzushii",
+    "kw-yorokobu",
+    "kw-kanashii",
+    "kw-tsukareru",
+    "kw-omiyage",
+    "kw-zenzen",
+    "kw-shitsumon",
+    "kw-hondana",
+    "kw-yuumei",
+    "kw-oboeru",
+    "kw-kyonen",
+    "kw-anzen",
+    "kw-kudamono",
+    "kw-kitanai",
+    "kw-keizai",
+    "kw-machigai",
+    "kw-mitsukeru",
+    "kw-densha",
+    "kw-maiban",
+    "kw-chawan",
+    "kw-renraku",
+    "kw-tokidoki",
+    "kw-mousugu",
+    "kw-chikatetsu",
+    "kw-kayoubi",
+    "kw-ureshii",
+    "kw-kaisha",
+    "kw-yukkuri",
+    "kw-okusan",
+    "kw-teinei",
+    "kw-tsutaeru",
+    "kw-hataraku",
+    "kw-massugu",
+    "kw-yakusoku",
+    "kw-bijutsu",
+    "kw-byouki",
+    "kw-issho",
+    "kw-kenkou",
+    "kw-imouto",
+    "kw-kyoumi",
+    "kw-shokuji",
+    "kw-ryokou",
+    "kw-daigaku",
+    "kw-seikatsu",
+    "kw-hontou",
+    "kw-kiiroi",
+    "kw-ginkou",
+    "kw-kuukou",
+    "kw-kanojo",
+    "kw-maiasa",
+    "kw-nigiyaka",
+    "kw-keisatsu",
+    "kw-kibishii",
+    "kw-oshieru",
+    "kw-atsumeru",
+    "kw-keiken",
+    "kw-shingou",
+    "kw-daisuki",
+    "kw-youfuku",
+    "kw-koibito",
+    "kw-sukunai",
+    "kw-kaminari",
+    "kw-ryokan",
+    "kw-onigiri",
+    "kw-undou",
+    "kw-shibaraku",
+    "kw-katakana",
+    "kw-koucha",
+    "kw-taifuu",
+    "kw-dekakeru",
+    "kw-rainen",
+    "kw-hotondo",
+    "kw-aisatsu",
+    "kw-tanoshii",
+    "kw-kutsushita",
+    "kw-okureru",
+    "kw-yappari",
+    "kw-shinbun",
+    "kw-murasaki",
+    "kw-abunai",
+    "kw-jouzu",
+    "kw-chiisai",
+    "kw-kotaeru",
+    "kw-yuubin",
+    "kw-taihen",
+    "kw-hiragana",
+    "kw-dandan",
+    "kw-nakanaka",
+    "kw-mainichi",
+    "kw-yuugata",
+    "kw-shiraberu",
+    "kw-tenin",
+    "kw-chikyuu"
+  ]
+}
