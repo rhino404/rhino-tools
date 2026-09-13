@@ -29,6 +29,8 @@
 
 Hub: https://ryno.tools/japanese/
 
+Kana Wordle: https://ryno.tools/japanese/wordle/ — free daily 4-kana hiragana word game with an always-on English clue, romaji or kana-keyboard input, learner hints (same row ↕ / same column ↔ / voicing-size ≈), unlimited practice and 3-kana easy mode, streak stats, and post-game word cards (kanji, romaji, meaning, example, pronunciation). JLPT N5/N4 vocabulary.
+
 Structured curriculum following Japan's 6-3-3 school system (13 path nodes: 1 Foundations + 6 Elementary + 3 Junior High + 3 High School). Currently available:
 
 - Foundations: Hiragana (104 characters with vivid mnemonics, gojūon grid), Katakana (104 characters with loanword examples)

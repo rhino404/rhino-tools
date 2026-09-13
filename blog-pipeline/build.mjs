@@ -244,7 +244,8 @@ function buildRelatedHtml(current, allParsed) {
         <ul>
 ${items}
         </ul>
-        <p><a href="${current.track.hubUrl}">Browse all ${current.track.label} practice tools on Ryno Tools →</a></p>
+        <p><a href="${current.track.hubUrl}">Browse all ${current.track.label} practice tools on Ryno Tools →</a></p>${current.track.slug === 'japanese' ? `
+        <p><a href="/japanese/wordle/">Play Kana Wordle — a free daily hiragana word puzzle →</a></p>` : ''}
       </section>`;
 }
 

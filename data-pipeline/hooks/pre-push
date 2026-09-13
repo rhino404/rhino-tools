@@ -20,4 +20,7 @@ node "$ROOT/blog-pipeline/backlog.mjs" --check
 echo "[pre-push] Running Japanese game tests..."
 node --test "$ROOT/src/japanese/tests/"*.test.mjs
 
+echo "[pre-push] Checking Kana Wordle schedule..."
+node "$ROOT/data-pipeline/wordle-schedule.mjs" --check
+
 echo "[pre-push] ✅ Pre-push checks passed."

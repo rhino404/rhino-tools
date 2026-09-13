@@ -483,5 +483,21 @@
     "relatedPosts": [
       "what-is-cicd-beginners-guide"
     ]
+  },
+  {
+    "slug": "kana-wordle-learn-japanese-words",
+    "title": "Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day",
+    "track": "japanese/foundations",
+    "intentKeyword": "japanese wordle",
+    "status": "idea",
+    "priority": "high",
+    "targetMonth": "2026-10",
+    "sourcesHint": "Spaced repetition and retrieval practice research; Wordle design analysis (daily scarcity, streaks, share grid); Kotobade Asobou as the Japanese-language precedent; JLPT N5 vocabulary lists.",
+    "differentiator": "Game-as-study-method angle — how the kana-table hints (row/column/voicing) turn each miss into a lesson; not a Wordle strategy guide.",
+    "relatedPosts": [
+      "how-to-learn-hiragana",
+      "what-is-jlpt-n5",
+      "hiragana-vs-katakana"
+    ]
   }
 ]
