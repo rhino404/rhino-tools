@@ -6,7 +6,7 @@
 
 // Static version string — increment this (e.g. v20260607b) on each deploy to force
 // the browser to detect a changed SW file and install a fresh cache.
-const CACHE_VERSION = 'v20260723d';
+const CACHE_VERSION = 'v20260913';
 const CORE_CACHE = `ryno-core-${CACHE_VERSION}`;
 const CONTENT_CACHE = `ryno-content-${CACHE_VERSION}`;
 
@@ -27,6 +27,7 @@ const CORE_ASSETS = [
   `${BASE_PATH}/css/blog.css`,
   `${BASE_PATH}/css/hub.css`,
   `${BASE_PATH}/css/japanese.css`,
+  `${BASE_PATH}/css/wordle.css`,
   `${BASE_PATH}/css/legal.css`,
   `${BASE_PATH}/index.js`,
   `${BASE_PATH}/services/pwaInstaller.js`,

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5" />
+
+  <title>Kana Wordle: Daily Japanese Word Game | Ryno Tools</title>
+  <meta name="description" content="Play Kana Wordle — a free daily Japanese word puzzle. Guess the 4-kana hiragana word in 6 tries with an English clue, learn N5 vocabulary, and track your streak. Works offline." />
+  <meta name="keywords" content="japanese wordle, kana wordle, hiragana wordle, japanese word game, learn hiragana game, jlpt n5 vocabulary game, daily japanese puzzle" />
+  <meta name="author" content="Ryno Tools" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+  <link rel="canonical" href="https://ryno.tools/japanese/wordle/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="image" href="/images/logo.webp" fetchpriority="high" type="image/webp" />
+
+  <link rel="icon" type="image/png" href="/images/favicon-96x96.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/images/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Ryno Tools" />
+  <link rel="manifest" href="/manifest.json?v=20260912" />
+  <meta name="theme-color" content="#0f1115" />
+
+  <meta property="og:site_name" content="Ryno Tools" />
+  <meta property="og:title" content="Kana Wordle — Daily Japanese Word Game" />
+  <meta property="og:description" content="Guess the 4-kana Japanese word in 6 tries. English clue, kana keyboard, learner hints, and a new word every day. Free, no login." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ryno.tools/japanese/wordle/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://ryno.tools/images/blog/japanese-blog-hero.jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kana Wordle — Daily Japanese Word Game" />
+  <meta name="twitter:description" content="Guess the 4-kana Japanese word in 6 tries. Learn hiragana and N5 vocabulary one puzzle a day." />
+  <meta name="twitter:image" content="https://ryno.tools/images/blog/japanese-blog-hero.jpeg" />
+
+  <link rel="alternate" type="application/rss+xml" title="Ryno Tools Blog" href="https://ryno.tools/blog/feed.xml" />
+
+  <meta name="google-adsense-account" content="ca-pub-5854133806080130" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WCJFB67G3V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-WCJFB67G3V");
+  </script>
+
+<!-- chrome-assets:start -->
+  <link rel="stylesheet" href="/css/theme.css?v=7978a3ce" />
+  <link rel="stylesheet" href="/css/chrome.css?v=e8580f28" />
+<!-- chrome-assets:end -->
+  <link rel="stylesheet" href="/css/modal.css?v=20260912" />
+  <link rel="stylesheet" href="/css/japanese.css?v=20260614c" />
+  <link rel="stylesheet" href="/css/wordle.css?v=20260912" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Ryno Tools", "item": "https://ryno.tools/" },
+      { "@type": "ListItem", "position": 2, "name": "Learn Japanese", "item": "https://ryno.tools/japanese/" },
+      { "@type": "ListItem", "position": 3, "name": "Kana Wordle", "item": "https://ryno.tools/japanese/wordle/" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://ryno.tools/japanese/wordle/#app",
+    "name": "Kana Wordle",
+    "alternateName": "Japanese Kana Wordle",
+    "url": "https://ryno.tools/japanese/wordle/",
+    "description": "A free daily Japanese word puzzle. Guess the 4-kana hiragana word in 6 tries using an English clue, a kana keyboard, and learner hints that teach the kana table.",
+    "applicationCategory": "GameApplication",
+    "applicationSubCategory": "EducationalGame",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["en", "ja"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "educationalLevel": "Beginner",
+    "teaches": "Japanese hiragana and JLPT N5 vocabulary",
+    "publisher": { "@type": "Organization", "name": "Ryno Tools", "url": "https://ryno.tools/" },
+    "isPartOf": { "@id": "https://ryno.tools/japanese/#page" },
+    "dateModified": "2026-09-12"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do you play Kana Wordle?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Guess the 4-kana Japanese word in 6 tries. An English clue is shown from the start. Type romaji (ka becomes か, kya becomes きゃ, tt becomes っ) or tap the kana keyboard. Green means right kana in the right spot, yellow means right kana in the wrong spot, and gray means the kana is not in the word." }
+      },
+      {
+        "@type": "Question",
+        "name": "What do the ≈, ↕ and ↔ marks mean?",
+        "acceptedAnswer": { "@type": "Answer", "text": "≈ means you have the right base kana but the wrong voicing or size — for example た when the answer has だ, or つ when the answer has っ. ↕ means the answer kana in that spot is in the same consonant row of the kana table (き when the answer has か). ↔ means it is in the same vowel column (ま when the answer has か). These learner hints can be switched off in Settings." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do small kana like ゃ and っ count as separate tiles?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each hiragana character is one tile, so きょう is three tiles and がっこう is four. This matches how Japanese keyboards and other Japanese word games work." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a new puzzle every day?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — a new daily word unlocks at midnight in your local time zone, and your streak is tracked on your device. Practice mode lets you play unlimited extra words, including an easier 3-kana set." }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="dark-mode">
+  <script>
+    try {
+      const t = localStorage.getItem('theme');
+      const d = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = t || (d ? 'dark' : 'light');
+      document.body.classList.remove('dark-mode', 'light-mode');
+      document.body.classList.add(theme === 'dark' ? 'dark-mode' : 'light-mode');
+      if (JSON.parse(localStorage.getItem('jp-wordle') || '{}')?.settings?.highContrast) document.body.classList.add('wd-hc');
+    } catch(e) {}
+  </script>
+
+  <!-- chrome-header:start active="japanese" -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="site-brand" aria-label="Ryno Tools Home">
+        <img src="/images/logos/ryno_logo_black_full.webp" alt="Ryno Tools" class="site-brand-wordmark site-brand-wordmark--light" width="876" height="226" />
+        <img src="/images/logos/ryno_logo_white_full.webp" alt="Ryno Tools" class="site-brand-wordmark site-brand-wordmark--dark" width="880" height="226" />
+      </a>
+      <button class="site-nav-toggle" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg class="hamburger-icon hamburger-open" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6"  x2="19" y2="6"/><line x1="3" y1="11" x2="19" y2="11"/><line x1="3" y1="16" x2="19" y2="16"/></svg>
+        <svg class="hamburger-icon hamburger-close" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="4" x2="18" y2="18"/><line x1="18" y1="4" x2="4" y2="18"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+            Topics
+            <svg class="nav-dropdown-caret" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2,3 5,7 8,3"/></svg>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="/ham-radio/">Ham Radio</a>
+            <a href="/falconry/">Falconry</a>
+            <a href="/security-plus/">Security+</a>
+            <a href="/devops/">DevOps</a>
+            <a href="/japanese/" aria-current="page">Japanese</a>
+          </div>
+        </div>
+        <a href="/blog/">Blog</a>
+        <a href="/pages/about.html">About</a>
+      </nav>
+      <button id="dark-mode-toggle" class="site-theme-toggle icon-btn" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+<!-- chrome-header:end -->
+
+  <main id="main" class="jp-page wd-page" data-learner-hints="true">
+    <nav class="wd-crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href="/japanese/">Learn Japanese</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page">Kana Wordle</li>
+      </ol>
+    </nav>
+
+    <div class="wd-bar">
+      <h1>Kana Wordle <span class="wd-chip" id="wd-chip">Daily</span></h1>
+      <div class="wd-icons">
+        <button class="wd-icon-btn" id="wd-btn-help" aria-label="How to play" title="How to play">?</button>
+        <button class="wd-icon-btn" id="wd-btn-stats" aria-label="Statistics" title="Statistics">📊</button>
+        <button class="wd-icon-btn" id="wd-btn-words" aria-label="My words" title="My words">📖</button>
+        <button class="wd-icon-btn" id="wd-btn-settings" aria-label="Settings" title="Settings">⚙</button>
+      </div>
+    </div>
+
+    <div class="wd-modes" role="group" aria-label="Game mode">
+      <button class="wd-mode-btn" data-mode="daily" aria-pressed="true">Daily</button>
+      <button class="wd-mode-btn" data-mode="practice" aria-pressed="false">Practice</button>
+      <button class="wd-mode-btn" data-mode="easy" aria-pressed="false">Easy (3)</button>
+    </div>
+
+    <div id="wd-banner" class="wd-banner" hidden></div>
+
+    <section class="wd-clue" aria-live="polite">
+      <div class="wd-clue-eyebrow" id="wd-clue-eyebrow">Clue</div>
+      <p class="wd-clue-text" id="wd-clue">Loading today's word…</p>
+      <p class="wd-bonus" id="wd-bonus" hidden></p>
+    </section>
+
+    <div id="wd-grid" class="wd-grid" role="grid" aria-label="Guess grid" tabindex="0"></div>
+
+    <div class="wd-input" id="wd-input" aria-hidden="true"></div>
+    <div id="wd-live" class="wd-sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <div id="wd-kb" class="wd-kb" role="group" aria-label="Kana keyboard"></div>
+
+    <section class="wd-about" id="about">
+      <h2>What is Kana Wordle?</h2>
+      <p>Kana Wordle is a free daily Japanese word game for beginners. Every day there is one 4-kana hiragana word to guess in 6 tries. Unlike classic Wordle, you always see an English clue — so the puzzle is about recalling the Japanese word and spelling it correctly in kana, not guessing blind. Each wrong guess still teaches you something about the kana table.</p>
+
+      <h2>How to play</h2>
+      <ul>
+        <li>Type <b>romaji</b> on a keyboard — <kbd class="wd-kbd">ka</kbd> → か, <kbd class="wd-kbd">kya</kbd> → きゃ, <kbd class="wd-kbd">tt</kbd> → っ, <kbd class="wd-kbd">nn</kbd> → ん — or tap the on-screen kana keyboard.</li>
+        <li>Use the <b>゛゜小</b> key to cycle the last kana through its variants (か → が, は → ば → ぱ, つ → っ).</li>
+        <li>Small kana such as ゃ, ゅ, ょ and っ count as their own tile.</li>
+        <li>Press <b>Enter</b> to submit. You have 6 guesses.</li>
+      </ul>
+      <div class="wd-legend" aria-label="Tile colours">
+        <div class="wd-legend-row"><span class="wd-tile" data-state="correct" lang="ja">か</span> Right kana, right spot.</div>
+        <div class="wd-legend-row"><span class="wd-tile" data-state="present" lang="ja">の</span> Right kana, wrong spot.</div>
+        <div class="wd-legend-row"><span class="wd-tile" data-state="absent" lang="ja">す</span> Not in the word.</div>
+        <div class="wd-legend-row"><span class="wd-tile" data-state="absent" data-hint="close" lang="ja">た</span> Right base kana, wrong voicing or size (た → だ, つ → っ).</div>
+        <div class="wd-legend-row"><span class="wd-tile" data-state="absent" data-hint="row" lang="ja">き</span> Answer kana here is in the same consonant row (き → か).</div>
+        <div class="wd-legend-row"><span class="wd-tile" data-state="absent" data-hint="col" lang="ja">ま</span> Answer kana here is in the same vowel column (ま → か).</div>
+      </div>
+
+      <h2>Why it helps you learn</h2>
+      <p>Every guess gives feedback in terms of the <a href="/japanese/">gojūon kana table</a>: same row, same column, or same base kana with different voicing. After each game you get a word card with the kanji, romaji, meaning, an example sentence, and pronunciation. Words you miss come back more often in Practice mode, and everything you have played is saved in <b>My words</b> on your device.</p>
+
+      <h2>FAQ</h2>
+      <details><summary>What do the ≈, ↕ and ↔ marks mean?</summary><p>≈ means you have the right base kana but the wrong voicing or size — た when the answer has だ, or つ when the answer has っ. ↕ means the answer kana in that spot is in the same consonant row (き when the answer has か). ↔ means it shares the vowel column (ま when the answer has か). Turn these learner hints off in Settings for a purer challenge.</p></details>
+      <details><summary>Do I need to know the word already?</summary><p>No. The clue tells you the meaning; the tiles teach you the spelling. If you do not know the word, guess any 4 kana and use the feedback. Every guess that happens to be a real word shows its meaning too.</p></details>
+      <details><summary>Is there a new puzzle every day?</summary><p>Yes — a new word unlocks at midnight in your time zone. Your streak, stats and word list are stored on this device only. Practice and Easy modes are unlimited.</p></details>
+      <details><summary>What is hard mode?</summary><p>Settings → Hide clue. You will not see the English meaning until the game ends, and your share result is marked (hard).</p></details>
+      <p>New to hiragana? Start with the <a href="/blog/how-to-learn-hiragana/">hiragana guide</a> or the <a href="/japanese/">interactive kana lessons</a>.</p>
+    </section>
+  </main>
+
+  <!-- chrome-footer:start -->
+  <footer class="site-footer">
+    <a href="/" class="site-footer-logo" aria-label="Ryno Tools — Home">
+      <img src="/images/logos/ryno_logo_white.webp" alt="Ryno Tools" class="site-footer-logo-img site-footer-logo-img--dark" width="423" height="328" />
+      <img src="/images/logos/ryno_logo_black.webp" alt="Ryno Tools" class="site-footer-logo-img site-footer-logo-img--light" width="427" height="335" />
+    </a>
+    <div class="site-footer-newsletter">
+      <p class="site-footer-newsletter-label">Stay in touch</p>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-status" id="newsletter-status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <div class="site-footer-social">
+      <a href="https://github.com/rhino404" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20">
+          <path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12.02c0 5.1 3.29 9.43 7.86 10.96.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.77 2.72 1.26 3.38.97.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.3 1.19-3.11-.12-.3-.52-1.52.11-3.17 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.83 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.65.23 2.87.11 3.17.74.81 1.19 1.85 1.19 3.11 0 4.43-2.68 5.4-5.24 5.69.41.35.78 1.04.78 2.1v3.11c0 .31.21.66.8.55A10.53 10.53 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/>
+        </svg>
+      </a>
+    </div>
+    <ul class="site-footer-nav">
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/pages/about.html">About</a></li>
+      <li><a href="/pages/privacy.html">Privacy</a></li>
+      <li><a href="/pages/terms.html">Terms</a></li>
+    </ul>
+    <p class="site-footer-copy">Copyright &copy; <script>document.write(new Date().getFullYear())</script> Ryno Tools. All rights reserved.</p>
+  </footer>
+  <script src="/js/chrome.js?v=93713c89"></script>
+<!-- chrome-footer:end -->
+
+  <script type="module" src="/japanese/wordle/wordle.js?v=20260912"></script>
+</body>
+</html>
