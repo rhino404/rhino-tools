@@ -5,8 +5,90 @@
     <link>https://ryno.tools/blog/</link>
     <description>Study guides and exam prep tips for Ham Radio, Falconry, and CompTIA Security+.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 22 Jul 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Sep 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://ryno.tools/blog/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title><![CDATA[Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day]]></title>
+    <link>https://ryno.tools/blog/kana-wordle-learn-japanese-words/</link>
+    <guid isPermaLink="true">https://ryno.tools/blog/kana-wordle-learn-japanese-words/</guid>
+    <pubDate>Sun, 13 Sep 2026 12:00:00 GMT</pubDate>
+    <description><![CDATA[Kana Wordle is a free daily hiragana word puzzle with an English clue and hints that explain every miss in terms of the kana table. Here is why one puzzle a day works, how to read the hints as a lesson, and a 4-week plan.]]></description>
+    <category><![CDATA[Japanese — Foundations]]></category>
+    <author>noreply@ryno.tools (Ask Ryno)</author>
+    <content:encoded><![CDATA[<p><strong>Kana Wordle</strong> is a free daily Japanese word game on Ryno Tools: you guess one 4-kana hiragana word in 6 tries, with an English clue shown from the start and learner hints that explain every miss in terms of the kana table. It is built for people still getting comfortable with hiragana who want a reason to touch Japanese every single day. Played alongside a hiragana course, a 3-minute puzzle habit becomes a slow, steady drill through roughly 400 JLPT N5 and N4 words.</p>
+<blockquote>
+<p><strong>TL;DR:</strong> Kana Wordle borrows the habit machinery that made Wordle stick (one puzzle a day, streaks, spoiler-free sharing) and points it at Japanese vocabulary. Because the English clue is always visible, each guess is an act of recall rather than blind guessing, and each miss is decoded with ↕, ↔ and ≈ marks that teach consonant rows, vowel columns and voicing marks. Play at <a href="https://ryno.tools/japanese/wordle/" target="_blank" rel="noopener noreferrer">ryno.tools/japanese/wordle/</a> — free, no login, works offline.</p>
+</blockquote>
+<h2>Why does a daily puzzle beat a flashcard session you keep skipping?</h2>
+<p>Most vocabulary plans fail on consistency, not content. A stack of 800 N5 flashcards is a fine resource that quietly stops being opened in week three. Wordle solved the consistency problem for millions of people, and Jen Clinehens's analysis of its design (UX Magazine, Choice Hacking) points to a few reasons: there is only <strong>one puzzle per day</strong>, so the game never exhausts you and the wait creates a small craving; a <strong>streak</strong> makes skipping a day feel like a loss; the colored square grid you share is memorable and spoiler-free, so friends prompt each other to play; and because a new puzzle arrives with each new day, the habit <strong>stacks</strong> onto morning coffee or a commute. A round takes a few minutes, which is small enough that people actually do it.</p>
+<p>Kana Wordle keeps every one of those levers: one 4-kana word at local midnight, a streak and win percentage, a guess distribution, and a spoiler-free emoji grid of green, yellow, orange and gray squares you can paste anywhere.</p>
+<p>The second reason a puzzle beats passive review is the <strong>testing effect</strong>. In Roediger and Karpicke's 2006 experiments, students who repeatedly restudied a passage felt more confident and did slightly better five minutes later, but students who had instead been tested recalled substantially more after two days and after a week. Pulling a fact out of memory strengthens it more than looking at it again. Every Kana Wordle turn is a retrieval attempt: you read the clue, try to produce がっこう from memory, and then have to spell it kana by kana.</p>
+<p>The third reason is <strong>spacing</strong>. Cepeda and colleagues' 2006 meta-analysis of 839 comparisons across 317 experiments found that practice spread over time beats the same practice massed together, and that the ideal gap between sessions grows with how long you want to remember. A once-a-day format is spaced practice by construction, and Practice mode brings words you missed back more often than words you got right, so your weakest items get the most repetitions.</p>
+<h2>How does Kana Wordle work?</h2>
+<p>The short version, so the rest of this post makes sense:</p>
+<ul>
+<li><strong>Daily mode</strong> gives you one 4-kana hiragana word and 6 guesses. A new word unlocks at midnight in your time zone.</li>
+<li><strong>The English clue is always shown</strong> (a description, not the dictionary meaning). Settings has a <strong>Hide clue</strong> hard mode that withholds the meaning until the game ends and marks your share result as hard.</li>
+<li><strong>Practice mode</strong> is unlimited, and <strong>Easy mode</strong> uses 3-kana words.</li>
+<li><strong>Input</strong> is romaji on your keyboard (<code>ka</code> becomes か, <code>kya</code> becomes きゃ, <code>tt</code> becomes っ, <code>nn</code> becomes ん) or taps on an on-screen gojūon keyboard whose ゛゜小 key cycles the last kana through its variants (か → が, は → ば → ぱ, つ → っ).</li>
+<li><strong>Small kana are their own tile.</strong> きょう is three tiles; がっこう is four.</li>
+<li><strong>Any well-formed hiragana guess is accepted.</strong> There is no ‘not in word list’ rejection, so you can probe with kana you know. If a guess happens to be a real word from the list, its meaning is shown as a bonus.</li>
+<li><strong>After each game</strong> you get a word card with kanji, romaji, meaning, part of speech, JLPT level, an example sentence and a pronunciation button that uses your browser's text-to-speech. Every word you meet is saved to a <strong>My words</strong> panel on your device.</li>
+</ul>
+<p>The word list is 546 hand-authored JLPT N5 and N4 words: 415 four-kana words for Daily and Practice, and 131 three-kana words for Easy. Nothing requires an account, and nothing leaves your device.</p>
+<h2>How do the hints turn every miss into a kana lesson?</h2>
+<p>This is what makes Kana Wordle a study tool rather than a novelty. Standard Wordle feedback has three states: <strong>green</strong> (right kana, right spot), <strong>yellow</strong> (in the word, wrong spot) and <strong>gray</strong> (not in the word). Kana Wordle adds three learner hints, and each maps to a piece of the <strong>gojūon</strong>, the traditional 5-by-10 grid that organizes the 46 base hiragana.</p>
+<p>In the gojūon, each 行 (<strong>gyō</strong>, usually translated "row") groups kana that share a consonant, so the か-row is か き く け こ. Each 段 (<strong>dan</strong>, "column") groups kana that share a vowel, so the a-column is あ か さ た な は ま や ら わ. Voiced marks (dakuten, ゛), semi-voiced marks (handakuten, ゜) and the small kana are derived from that core grid rather than part of it (our <a href="https://ryno.tools/blog/how-to-learn-hiragana/" target="_blank" rel="noopener noreferrer">hiragana guide</a> walks through all of it). Kana Wordle's hint labels use those standard names, and its on-screen keyboard lays the table out the traditional Japanese way, each consonant row standing as a vertical column with the vowels running across, which is why the consonant hint uses an up-down arrow and the vowel hint a left-right one:</p>
+<ul>
+<li><strong>↕</strong> means the answer kana in that slot is in the <strong>same consonant row</strong> as your guess (you played き, the answer has か).</li>
+<li><strong>↔</strong> means the answer kana in that slot is in the <strong>same vowel column</strong> (you played ま, the answer has か).</li>
+<li><strong>≈</strong> means you have the <strong>right base kana but the wrong voicing or size</strong> (you played た, the answer has だ; you played つ, the answer has っ). It shows as an orange ring around the tile.</li>
+</ul>
+<p>Here is a worked example, checked against the game's engine. The answer is がっこう (school). Your first guess is たっこい:</p>
+<ul>
+<li><strong>た ↔</strong> — not in the word, but the answer here (が) is in the same vowel column; た and が are both a-sounds. Slot 1 is an a-column kana other than た.</li>
+<li><strong>っ</strong> green and <strong>こ</strong> green — right kana, right spot.</li>
+<li><strong>い ↕</strong> — the answer here (う) is in the same consonant row. い and う both sit in the あ row, the vowel-only row. Slot 4 is one of あ う え お.</li>
+</ul>
+<p>Your second guess is かこいん:</p>
+<ul>
+<li><strong>か ≈</strong> — right base kana, but the answer is the voiced form が. Add the dakuten.</li>
+<li><strong>こ</strong> yellow — こ is in the word, just not in slot 2 (your first guess already turned it green in slot 3).</li>
+<li><strong>い</strong> and <strong>ん</strong> gray — not in the word at all.</li>
+</ul>
+<p>Two guesses in, you have not just narrowed the answer; you have rehearsed the three things beginners most often get wrong. The ↔ mark made you think about which kana share a vowel with た. The ↕ mark made you scan the あ row. The ≈ mark reminded you that か and が are the same shape with a different sound, and that the difference changes the word. Over dozens of puzzles those scans become automatic, which is exactly the fluency you need to stop reading hiragana one character at a time. A <strong>dot on a keyboard key</strong> reinforces the same idea: it means one of that key's variants (が, っ and so on) already has a known state, so you learn to treat か and が as a family.</p>
+<blockquote>
+<p><strong>Exam tip:</strong> The JLPT N5 expects you to read typical sentences written in hiragana, katakana and basic kanji, and its vocabulary questions test exact spellings. Voicing and small kana are where beginners lose points: がっこう (school) is not かっこう, and きって (stamp) is not きて. The ≈ hint drills exactly that distinction every time it appears, so pay attention to it rather than clicking past it.</p>
+</blockquote>
+<p>If the arrows feel like too much help, switch learner hints off in Settings and play with plain green, yellow and gray. The mechanics owe a clear debt to <strong>Kotobade Asobou</strong> (言葉で遊ぼう), the earlier Japanese-language Wordle, which also uses 4-kana words and marks close kana, matching vowels and matching consonants with similar symbols. Kotobade Asobou gives 12 tries, requires a valid dictionary word, and assumes you already read Japanese. Kana Wordle is the beginner's version: 6 tries, an English clue from the start, and hints explained in terms a first-month learner can use.</p>
+<h2>What does Kana Wordle not do?</h2>
+<p>An honest scope note, because a game that overpromises is worse than one that does not:</p>
+<ul>
+<li><strong>It does not teach grammar.</strong> Each word card's example sentence shows the word in context, but there is no explanation of particles or conjugation. The Sentences track at <a href="https://ryno.tools/japanese/" target="_blank" rel="noopener noreferrer">ryno.tools/japanese/</a> does that.</li>
+<li><strong>It does not drill kanji reading.</strong> Kanji appear on the word card so you recognize the written form, but you type and see hiragana only.</li>
+<li><strong>It does not cover katakana.</strong> Every answer is native hiragana vocabulary; loanwords are out of scope. See <a href="https://ryno.tools/blog/hiragana-vs-katakana/" target="_blank" rel="noopener noreferrer">hiragana vs katakana</a> for why katakana is a separate job.</li>
+<li><strong>It is not the full N5 list.</strong> 546 words against the ~800 usually cited for N5, with N4 words mixed in, so treat it as a core-vocabulary drill, not a checklist. Our <a href="https://ryno.tools/blog/what-is-jlpt-n5/" target="_blank" rel="noopener noreferrer">JLPT N5 overview</a> explains what the test actually asks.</li>
+<li><strong>Stats live on one device.</strong> There is no account, so a streak on your phone does not carry to your laptop.</li>
+</ul>
+<p>Kana Wordle is a supplement, not a course. Pair it with real lessons and it earns its place; use it alone and you will learn 400 words and not much else.</p>
+<h2>How do you pair the game with hiragana lessons? A four-week plan</h2>
+<p>This plan assumes 15 minutes a day: about 10 on the hub's lessons and 3 to 5 on the puzzle.</p>
+<p><strong>Week 1 — the base 46.</strong> Work through the vowel row and the か through な rows in the hiragana lessons at <a href="https://ryno.tools/japanese/" target="_blank" rel="noopener noreferrer">ryno.tools/japanese/</a>. In the game, stay in <strong>Easy mode</strong> (3-kana words) with hints on, and use the on-screen kana keyboard rather than romaji so you are looking at hiragana shapes, not Latin letters. Expect lots of gray; that is fine.</p>
+<p><strong>Week 2 — finish the grid, add dakuten.</strong> Cover は through ん, then the voiced and semi-voiced rows (が ざ だ ば ぱ). Move to the <strong>Daily</strong> puzzle and start typing romaji so your fingers learn that <code>ga</code> and <code>ka</code> are one modifier apart. When you see ≈, say the pair out loud (か, が) before fixing it.</p>
+<p><strong>Week 3 — small kana and yōon.</strong> Learn っ and the きゃ きゅ きょ combinations. Open <strong>My words</strong>, tap <strong>Practice missed words</strong>, and clear the backlog from weeks one and two. Start sharing your emoji grid with a study partner; a second person is the cheapest streak insurance there is.</p>
+<p><strong>Week 4 — remove the scaffolding.</strong> Turn on <strong>Hide clue</strong> in Settings to test true recall on the Daily puzzle, and switch it back off whenever a Practice word is new to you. Read each example sentence in My words aloud with the pronunciation button. By now you read hiragana at a glance, you have met well over a hundred N5 words, and you are ready for the Vocabulary and Sentences tracks on the hub. Keep the daily puzzle going; it costs three minutes and protects everything you just built.</p>
+<h2>Frequently asked questions</h2>
+<h3>Is there a Japanese Wordle?</h3>
+<p>Yes. <a href="https://ryno.tools/japanese/wordle/" target="_blank" rel="noopener noreferrer">Kana Wordle</a> on Ryno Tools is a free daily Japanese Wordle for learners: one 4-kana hiragana word, 6 guesses, an English clue from the start, and hints that explain each miss using the kana table. Kotobade Asobou is an earlier Japanese-language Wordle for people who already read Japanese, with 4-kana words, 12 tries and a dictionary-word requirement.</p>
+<h3>Do I need to know the word already?</h3>
+<p>No. The clue gives you the meaning and the tiles teach you the spelling. Any well-formed hiragana guess is accepted, so start with kana you know and let the green, yellow, gray, ≈, ↕ and ↔ feedback narrow the answer. When a guess happens to be a real word from the list, its meaning is shown as a bonus.</p>
+<h3>Does Kana Wordle work offline?</h3>
+<p>Yes. Ryno Tools is a progressive web app. After you have opened Kana Wordle once while online, the page, word list and styles are cached on your device and the game keeps working without a connection. Your streak, statistics and My words list are stored locally on that device only.</p>
+<h3>Do small kana count as their own tile?</h3>
+<p>Yes. Each hiragana character is one tile, so きょう is three tiles and がっこう is four. The ゛゜小 key cycles the last kana through its voiced, semi-voiced and small variants, and in romaji a doubled consonant (<code>tt</code>) produces っ.</p>
+<h3>How many words are in Kana Wordle?</h3>
+<p>546 hand-authored JLPT N5 and N4 words: 415 four-kana words for Daily and Practice, and 131 three-kana words for Easy mode. Each word card shows kanji, romaji, meaning, part of speech, JLPT level, an example sentence and a pronunciation button.</p>]]></content:encoded>
+  </item>
   <item>
     <title><![CDATA[Blue-Green vs. Canary Deployment: Which Strategy Should You Use?]]></title>
     <link>https://ryno.tools/blog/blue-green-vs-canary-deployment/</link>

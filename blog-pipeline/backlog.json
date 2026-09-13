@@ -1,5 +1,23 @@
 [
   {
+    "slug": "kana-wordle-learn-japanese-words",
+    "title": "Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day",
+    "track": "japanese/foundations",
+    "intentKeyword": "japanese wordle",
+    "status": "published",
+    "priority": "high",
+    "targetMonth": "2026-10",
+    "sourcesHint": "Spaced repetition and retrieval practice research; Wordle design analysis (daily scarcity, streaks, share grid); Kotobade Asobou as the Japanese-language precedent; JLPT N5 vocabulary lists.",
+    "differentiator": "Game-as-study-method angle — how the kana-table hints (row/column/voicing) turn each miss into a lesson; not a Wordle strategy guide.",
+    "relatedPosts": [
+      "how-to-learn-hiragana",
+      "what-is-jlpt-n5",
+      "hiragana-vs-katakana"
+    ],
+    "publishedDate": "2026-09-13",
+    "refreshBy": "2027-09-13"
+  },
+  {
     "slug": "blue-green-vs-canary-deployment",
     "title": "Blue-Green vs Canary Deployments Explained",
     "track": "devops/cicd",
@@ -482,22 +500,6 @@
     "differentiator": "Linux command reference for DevOps practitioners — hands-on tooling, not concepts or architecture.",
     "relatedPosts": [
       "what-is-cicd-beginners-guide"
-    ]
-  },
-  {
-    "slug": "kana-wordle-learn-japanese-words",
-    "title": "Kana Wordle: Learn 400 Japanese Words by Playing One Puzzle a Day",
-    "track": "japanese/foundations",
-    "intentKeyword": "japanese wordle",
-    "status": "idea",
-    "priority": "high",
-    "targetMonth": "2026-10",
-    "sourcesHint": "Spaced repetition and retrieval practice research; Wordle design analysis (daily scarcity, streaks, share grid); Kotobade Asobou as the Japanese-language precedent; JLPT N5 vocabulary lists.",
-    "differentiator": "Game-as-study-method angle — how the kana-table hints (row/column/voicing) turn each miss into a lesson; not a Wordle strategy guide.",
-    "relatedPosts": [
-      "how-to-learn-hiragana",
-      "what-is-jlpt-n5",
-      "hiragana-vs-katakana"
     ]
   }
 ]
