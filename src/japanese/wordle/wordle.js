@@ -12,7 +12,7 @@ import {
 import { createStore, ensureDaily, recordWord, markWordSeen, pushRecent } from '../games/wordleStore.js';
 import { createComplexModal, showStatusModal } from '../../ui/modal.js';
 
-const WORDS_URL = '/japanese/data/wordle-words.json?v=20260912';   // bump when the list changes
+const WORDS_URL = '/japanese/data/wordle-words.json?v=20260913';   // bump when the list changes
 const SHARE_URL = 'https://ryno.tools/japanese/wordle/';
 
 // ── Analytics (consent-gated by chrome.js; gtag may be absent) ────────────────

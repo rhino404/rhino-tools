@@ -107,7 +107,7 @@ test(`coverage (${COVERAGE_STRICT ? 'strict' : 'warn-only'}): kana diversity and
   ];
   const hist = {};
   for (const w of four) for (const c of splitKana(w.word)) hist[c] = (hist[c] || 0) + 1;
-  const gojuon = [...'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん'];
+  const gojuon = [...'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわん']; // を is particle-only, never inside a word
   const thin = gojuon.filter(c => (hist[c] || 0) < 5);
   checks.push([`every gojūon kana ≥5× (thin: ${thin.join('') || 'none'})`, thin.length === 0]);
 
