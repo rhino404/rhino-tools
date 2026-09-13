@@ -563,13 +563,17 @@ const orgLd = {
       name: 'Certification Exam Prep Tracks',
       url: 'https://ryno.tools/',
       publisher: { '@id': 'https://ryno.tools/#org' },
-      hasPart: Object.entries(content)
-        .filter(([k]) => !k.startsWith('_'))
-        .map(([, c]) => ({
-          '@type': 'WebPage',
-          name: c.hubTitle,
-          url: `https://ryno.tools/${c.slug}/`
-        }))
+      hasPart: [
+        ...Object.entries(content)
+          .filter(([k]) => !k.startsWith('_'))
+          .map(([, c]) => ({
+            '@type': 'WebPage',
+            name: c.hubTitle,
+            url: `https://ryno.tools/${c.slug}/`
+          })),
+        // standalone pages (e.g. Kana Wordle) listed under `_pages` in category-content.json
+        ...(content._pages || []).map(pg => ({ '@type': 'WebPage', name: pg.name, url: pg.url }))
+      ]
     }
   ]
 };

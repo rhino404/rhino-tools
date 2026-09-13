@@ -82,6 +82,10 @@ Three active-recall practice modes per skill:
 
 Progress tracked per skill in browser localStorage. Mastery threshold: 3 correct answers per item. No account required, no server calls.
 
+### Kana Wordle (daily game)
+
+https://ryno.tools/japanese/wordle/ — a free daily Japanese Wordle for beginners. One 4-kana hiragana word per day, 6 guesses, English clue always shown. Input by romaji (ka → か, kya → きゃ, tt → っ, nn → ん) or an on-screen gojūon kana keyboard with a ゛゜小 modifier key. Feedback: green (right kana, right spot), yellow (in the word, wrong spot), gray (absent), plus learner hints — ≈ same base kana with different voicing/size (た→だ, つ→っ), ↕ same consonant row, ↔ same vowel column. Any well-formed hiragana guess is accepted; guesses that are real words show their meaning. Unlimited Practice mode and a 3-kana Easy mode; missed words resurface more often. Post-game word card with kanji, romaji, meaning, example sentence, and browser pronunciation. Streak, win %, and guess distribution stored in localStorage; spoiler-free emoji share. Word list: 415 four-kana + 131 three-kana JLPT N5/N4 words, hand-authored.
+
 ## How the App Works
 
 ### Study Mode

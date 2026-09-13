@@ -1,5 +1,11 @@
 {
   "_note": "Editorial content for generated category hub pages. Keyed by category value (DATA_SOURCES keys). Slug = public URL path (may differ from category value). Edit this file; run generate-pages.mjs to emit hub HTML.",
+  "_pages": [
+    {
+      "name": "Kana Wordle — Free Daily Japanese Wordle (Hiragana) | Ryno Tools",
+      "url": "https://ryno.tools/japanese/wordle/"
+    }
+  ],
   "ham-radio": {
     "slug": "ham-radio",
     "label": "Ham Radio",
@@ -64,7 +70,6 @@
       "All three exams are multiple-choice with four answer choices. The Technician exam draws 35 questions from its pool; General draws 35; Extra draws 50. Because the full question pools are publicly published, systematic practice is the most efficient preparation strategy — and Ryno Tools lets you drill by topic, filter by tag, and run timed exam simulations that mirror the real test format."
     ]
   },
-
   "falconry": {
     "slug": "falconry",
     "label": "Falconry",
@@ -123,7 +128,6 @@
       "Questions cover all five subject areas tested on the apprentice exam: raptor biology and species identification, mews housing and equipment standards, health and nutrition management, training and hunting practices, and federal and state regulations. Every question includes a detailed explanation citing the relevant regulation or biological principle."
     ]
   },
-
   "cybersecurity": {
     "slug": "security-plus",
     "label": "Security+",
@@ -178,7 +182,6 @@
       "Ryno Tools' 314 Security+ practice questions are aligned to the official exam objectives and tagged by domain. Each question includes a detailed explanation of why the correct answer is right and why each distractor is wrong — the explanatory feedback format that the research shows improves retention over simple answer-checking."
     ]
   },
-
   "devops": {
     "slug": "devops",
     "label": "DevOps",
